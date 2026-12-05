@@ -241,12 +241,28 @@ def extract_signals(html, page, base):
 
 def _sitemap_products(base, fetcher):
     out = []
+    seen = set()
+
+    def grab(xml):
+        return re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml)
+
     for path in ("/sitemap_products.xml", "/sitemap.xml"):
         try:
-            xml, _ = fetcher(urllib.parse.urljoin(base, path))
+            xml, final = fetcher(urllib.parse.urljoin(base, path))
         except Exception:
             continue
-        for loc in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml):
+        locs = grab(xml)
+        subs = [l for l in locs if l.endswith(".xml") or ".xml?" in l]
+        subs.sort(key=lambda l: "product" not in l.lower())
+        for sub in subs[:3]:
+            if sub in seen:
+                continue
+            seen.add(sub)
+            try:
+                locs += grab(fetcher(sub)[0])
+            except Exception:
+                pass
+        for loc in locs:
             if re.search(r"/products?/|/p\d+", loc) and loc not in out:
                 out.append(loc)
         if out:
@@ -435,12 +451,12 @@ def analyze(result):
     if missing and pix:
         add("pixels_gap", "بعض بكسلات الإعلان غير ظاهرة: " + "، ".join(missing),
             "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
-            "الظاهر: " + "، ".join(sorted(pix)), "not_seen", "low")
+            "الظاهر في الصفحة: " + "، ".join(sorted(pix)) + ". قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.", "not_seen", "low")
 
     if not home.get("whatsapp_link"):
         add("whatsapp", "لا رابط واتساب ظاهر",
             "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
-            "لا رابط wa.me في الصفحة الرئيسية.", "not_seen", "low")
+            "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.", "not_seen", "low")
 
     order = {"high": 0, "medium": 1, "low": 2}
     out.sort(key=lambda x: (order[x["impact"]], {"seen": 0, "not_seen": 1, "idea": 2}[x["confidence"]]))
@@ -458,6 +474,7 @@ def summarize(result):
         "errors": [p[2].get("error", "") for p in result["pages"] if p[0] == "product_failed"][:2],
         "findings": findings,
         "limits": ["يعتمد الفحص على الصفحات العامة فقط. «غير ظاهر» لا يعني غير موجود.",
+                   "لا يشغّل الفحص جافاسكربت: ما يُحمَّل بعد فتح الصفحة (قوائم منتجات وبعض البكسلات) قد لا يظهر له.",
                    "لا يرى الفحص المبيعات ولا العملاء ولا المخزون ولا الخصومات الفعلية: هذه تحتاج ربط المتجر.",
                    "المقارنة مع " + str(BENCH["n_peers"]) + " متاجر قهوة فقط، فلا تُعمَّم على قطاعات أخرى."],
         "benchmark_scope": BENCH["scope"],

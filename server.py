@@ -243,7 +243,7 @@ def detect_status(input_url, final_url, html, text):
     """parked | closed | geo | moved | ok"""
     h = html[:200000]
     if len(html) < 60000 and re.search(r"_trfd|parkingcrew|sedoparking|bodis\.com|domain (?:is|may be) for sale|"
-                                        r"wsimg\.com/parking|\"ap\"\s*:\s*\"parking\"|ap:\s*\"parking\"", h, re.I):
+                                        r"wsimg\.com/parking|\"ap\"\s*:\s*\"parking\"|ap:\s*\"parking\"|location\.href\s*=\s*[\"']/lander", h, re.I):
         return {"kind": "parked", "note": "الدومين معروض للبيع أو موقوف عند شركة الدومينات، ولا يوجد متجر عليه."}
     if re.search(r"المتجر مغلق|قيد الصيانة|المتجر غير متاح|المتجر غير موجود|store is (?:closed|unavailable)|under maintenance",
                  text[:3000], re.I):

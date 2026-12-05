@@ -53,6 +53,10 @@ class TestStatus(unittest.TestCase):
         st = n.detect_status("https://x.com/", "https://x.com/", '<script>window._trfd.push({"ap":"parking"})</script>', "")
         self.assertEqual(st["kind"], "parked")
 
+    def test_parked_lander_redirect(self):
+        st = n.detect_status("https://x.com/", "https://x.com/", '<script>window.onload=function(){window.location.href="/lander"}</script>', "")
+        self.assertEqual(st["kind"], "parked")
+
     def test_geo(self):
         st = n.detect_status("https://arabianoud.com/", "https://us.arabianoud.com/en", "x" * 5000, "متجر")
         self.assertEqual(st["kind"], "geo")

@@ -420,5 +420,249 @@
    "trust": false,
    "prod_links": []
   }
+ },
+ {
+  "url": "https://salla.sa/ahkidsdress",
+  "final": "https://salla.sa/ahkidsdress",
+  "home": {
+   "text_len": 418,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": false,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  },
+  "product": {
+   "text_len": 231,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
+ },
+ {
+  "url": "https://salla.sa/luxury-boutiquez",
+  "final": "https://salla.sa/luxury-boutiquez",
+  "home": {
+   "text_len": 120,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": false,
+   "stars": false,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
+ },
+ {
+  "url": "https://salla.sa/tarastoresa",
+  "final": "https://salla.sa/tarastoresa",
+  "home": {
+   "text_len": 130,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": false,
+   "stars": false,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
+ },
+ {
+  "url": "https://salla.sa/orekabeauty",
+  "final": "https://salla.sa/orekabeauty",
+  "home": {
+   "text_len": 2961,
+   "tabby": true,
+   "tamara": true,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": true,
+   "prod_links": []
+  },
+  "product": {
+   "text_len": 4370,
+   "tabby": true,
+   "tamara": true,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": true,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
+ },
+ {
+  "url": "https://salla.sa/MARIVA",
+  "final": "https://salla.sa/MARIVA",
+  "home": {
+   "text_len": 313,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": false,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  },
+  "product": {
+   "text_len": 232,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
+ },
+ {
+  "url": "https://salla.sa/alaman-lltmwr",
+  "final": "https://salla.sa/alaman-lltmwr",
+  "home": {
+   "text_len": 1105,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": false,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  },
+  "product": {
+   "text_len": 551,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": false,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
+ },
+ {
+  "url": "https://salla.sa/candyzone1",
+  "final": "https://salla.sa/candyzone1",
+  "home": {
+   "text_len": 3339,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": true,
+   "trust": true,
+   "prod_links": []
+  },
+  "product": {
+   "text_len": 4485,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
+ },
+ {
+  "url": "https://salla.sa/golden.care",
+  "final": "https://salla.sa/golden.care",
+  "home": {
+   "text_len": 40,
+   "tabby": false,
+   "tamara": false,
+   "installment_text": false,
+   "whatsapp": false,
+   "stars": false,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
+ },
+ {
+  "url": "https://salla.sa/tfly-alsghyr-moalyd",
+  "final": "https://salla.sa/tfly-alsghyr-moalyd",
+  "home": {
+   "text_len": 7475,
+   "tabby": true,
+   "tamara": true,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": true,
+   "prod_links": []
+  },
+  "product": {
+   "text_len": 3142,
+   "tabby": true,
+   "tamara": true,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
+ },
+ {
+  "url": "https://salla.sa/zurastore",
+  "final": "https://salla.sa/zurastore",
+  "home": {
+   "text_len": 2476,
+   "tabby": true,
+   "tamara": true,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": true,
+   "prod_links": []
+  },
+  "product": {
+   "text_len": 5206,
+   "tabby": true,
+   "tamara": true,
+   "installment_text": false,
+   "whatsapp": true,
+   "stars": true,
+   "rating_num": false,
+   "free_ship": false,
+   "trust": false,
+   "prod_links": []
+  }
  }
 ]

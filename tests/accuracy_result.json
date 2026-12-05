@@ -1,27 +1,27 @@
 {
  "v2": {
-  "ok": 50,
-  "total": 55,
+  "ok": 81,
+  "total": 90,
   "per": {
    "bnpl": [
-    9,
-    11
+    16,
+    18
    ],
    "whatsapp": [
-    10,
-    11
+    16,
+    18
    ],
    "ratings": [
-    10,
-    11
+    17,
+    18
    ],
    "free_ship": [
-    10,
-    11
+    17,
+    18
    ],
    "trust": [
-    11,
-    11
+    15,
+    18
    ]
   }
  },
@@ -54,7 +54,14 @@
     "ratings_text_only",
     "ship_none",
     "no_ga"
-   ]
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": true,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://skateingstore.zid.store/",
@@ -86,7 +93,14 @@
     "ratings_text_only",
     "ship_none",
     "no_ga"
-   ]
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": true,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://mothhelah-store.com/ar",
@@ -114,7 +128,14 @@
     "delivery_time",
     "ship_none",
     "subscription"
-   ]
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/sara1.roaster",
@@ -140,7 +161,14 @@
     "delivery_time",
     "ship_none",
     "subscription"
-   ]
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/sky.roastery",
@@ -169,7 +197,14 @@
     "meta_desc",
     "ship_none",
     "subscription"
-   ]
+   ],
+   "v1": {
+    "bnpl": false,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/MaysAbaya.sa",
@@ -195,7 +230,14 @@
     "bnpl_gap",
     "delivery_time",
     "ship_none"
-   ]
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/al-ahoud-l",
@@ -225,7 +267,14 @@
     "ratings_zero",
     "delivery_time",
     "ship_none"
-   ]
+   ],
+   "v1": {
+    "bnpl": false,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/am.line.abaya",
@@ -253,7 +302,14 @@
     "ratings_zero",
     "delivery_time",
     "ship_none"
-   ]
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/shdn.abaya",
@@ -280,7 +336,14 @@
     "ratings_zero",
     "delivery_time",
     "ship_none"
-   ]
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/woven-2030",
@@ -307,7 +370,14 @@
     "delivery_time",
     "ratings_text_only",
     "ship_none"
-   ]
+   ],
+   "v1": {
+    "bnpl": false,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/tarhaa__",
@@ -335,7 +405,14 @@
     "empty_desc",
     "delivery_time",
     "ship_none"
-   ]
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/gozlan",
@@ -363,7 +440,14 @@
     "delivery_time",
     "meta_desc",
     "ship_none"
-   ]
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   },
   {
    "url": "https://salla.sa/qamra.sa",
@@ -379,7 +463,8 @@
    "sector": "general",
    "sector_expected": null,
    "score": null,
-   "findings": []
+   "findings": [],
+   "v1": null
   },
   {
    "url": "https://salla.sa/nwadercoffee",
@@ -395,15 +480,332 @@
    "sector": "coffee",
    "sector_expected": null,
    "score": null,
-   "findings": []
+   "findings": [],
+   "v1": null
+  },
+  {
+   "url": "https://salla.sa/ahkidsdress",
+   "truth": {
+    "bnpl": false,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": false
+   },
+   "v2": {
+    "bnpl": false,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": true
+   },
+   "status": "ok",
+   "sector": "kids",
+   "sector_expected": "kids",
+   "score": 71,
+   "findings": [
+    "bnpl_none",
+    "empty_desc",
+    "delivery_time",
+    "ship_none"
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
+  },
+  {
+   "url": "https://salla.sa/luxury-boutiquez",
+   "truth": {
+    "bnpl": false,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": false
+   },
+   "v2": null,
+   "status": "closed",
+   "sector": "general",
+   "sector_expected": null,
+   "score": null,
+   "findings": [],
+   "v1": null
+  },
+  {
+   "url": "https://salla.sa/tarastoresa",
+   "truth": {
+    "bnpl": false,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": false
+   },
+   "v2": null,
+   "status": "closed",
+   "sector": "general",
+   "sector_expected": null,
+   "score": null,
+   "findings": [],
+   "v1": null
+  },
+  {
+   "url": "https://salla.sa/orekabeauty",
+   "truth": {
+    "bnpl": true,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": true
+   },
+   "v2": {
+    "bnpl": true,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": true
+   },
+   "status": "ok",
+   "sector": "beauty",
+   "sector_expected": "beauty",
+   "score": 98,
+   "findings": [
+    "delivery_time",
+    "ship_none",
+    "subscription"
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": null
+   }
+  },
+  {
+   "url": "https://salla.sa/MARIVA",
+   "truth": {
+    "bnpl": false,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": false
+   },
+   "v2": {
+    "bnpl": false,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": true
+   },
+   "status": "ok",
+   "sector": "sweets_dates",
+   "sector_expected": "sweets_dates",
+   "score": 69,
+   "findings": [
+    "bnpl_none",
+    "empty_desc",
+    "delivery_time",
+    "ratings_text_only",
+    "ship_none"
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
+  },
+  {
+   "url": "https://salla.sa/alaman-lltmwr",
+   "truth": {
+    "bnpl": false,
+    "whatsapp": false,
+    "ratings": true,
+    "free_ship": false,
+    "trust": false
+   },
+   "v2": {
+    "bnpl": false,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": true
+   },
+   "status": "ok",
+   "sector": "sweets_dates",
+   "sector_expected": "sweets_dates",
+   "score": 62,
+   "findings": [
+    "bnpl_none",
+    "empty_desc",
+    "ratings_zero",
+    "delivery_time",
+    "ship_none"
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
+  },
+  {
+   "url": "https://salla.sa/candyzone1",
+   "truth": {
+    "bnpl": false,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": true,
+    "trust": true
+   },
+   "v2": {
+    "bnpl": false,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": true,
+    "trust": true
+   },
+   "status": "moved",
+   "sector": "sweets_dates",
+   "sector_expected": "sweets_dates",
+   "score": 70,
+   "findings": [
+    "bnpl_none",
+    "empty_desc",
+    "ship_threshold"
+   ],
+   "v1": {
+    "bnpl": false,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": true,
+    "trust": null
+   }
+  },
+  {
+   "url": "https://salla.sa/golden.care",
+   "truth": {
+    "bnpl": false,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": false
+   },
+   "v2": null,
+   "status": "moved",
+   "sector": "general",
+   "sector_expected": "general",
+   "score": null,
+   "findings": [],
+   "v1": null
+  },
+  {
+   "url": "https://salla.sa/tfly-alsghyr-moalyd",
+   "truth": {
+    "bnpl": true,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": true
+   },
+   "v2": {
+    "bnpl": true,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": true
+   },
+   "status": "moved",
+   "sector": "kids",
+   "sector_expected": "kids",
+   "score": 80,
+   "findings": [
+    "ratings_zero",
+    "empty_desc",
+    "delivery_time",
+    "ship_none"
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": true,
+    "free_ship": false,
+    "trust": null
+   }
+  },
+  {
+   "url": "https://salla.sa/zurastore",
+   "truth": {
+    "bnpl": true,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": true
+   },
+   "v2": {
+    "bnpl": true,
+    "whatsapp": true,
+    "ratings": true,
+    "free_ship": false,
+    "trust": true
+   },
+   "status": "moved",
+   "sector": "beauty",
+   "sector_expected": "beauty",
+   "score": 89,
+   "findings": [
+    "ratings_zero",
+    "delivery_time",
+    "ship_none",
+    "subscription"
+   ],
+   "v1": {
+    "bnpl": true,
+    "whatsapp": false,
+    "ratings": false,
+    "free_ship": false,
+    "trust": null
+   }
   }
  ],
  "sector": [
-  12,
-  12
+  20,
+  20
  ],
  "closed": [
-  2,
-  2
- ]
+  4,
+  4
+ ],
+ "v1_production_errors": 22,
+ "v1_pathfix": {
+  "ok": 41,
+  "total": 72,
+  "per": {
+   "bnpl": [
+    13,
+    18
+   ],
+   "whatsapp": [
+    5,
+    18
+   ],
+   "ratings": [
+    6,
+    18
+   ],
+   "free_ship": [
+    17,
+    18
+   ],
+   "trust": [
+    0,
+    0
+   ]
+  }
+ }
 }

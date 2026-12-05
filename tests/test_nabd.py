@@ -82,6 +82,15 @@ class TestAnalysis(unittest.TestCase):
         self.assertEqual(run("https://salla.sa/MaysAbaya.sa")["sector"]["key"], "abaya")
         self.assertEqual(run("https://sklxam.zid.store/")["sector"]["key"], "electronics")
 
+    def test_sector_dates_sweets_beauty(self):
+        d = n.detect_sector
+        self.assertEqual(d("MARIVA", "متجر متخصص في تقديم المعمول الفاخر والتمور المحشوة", "")["key"], "sweets_dates")
+        self.assertEqual(d("الأمان للتمور", "متجر متخصص في تجارة التمور", "العودة للرئيسية " * 8)["key"], "sweets_dates")
+        self.assertEqual(d("كاندي زون", "حلويات مستوردة", "")["key"], "sweets_dates")
+        self.assertEqual(d("متجر زورا", "تسوقي مكياج وعطور ومنتجات العناية بالبشرة", "عطور " * 100)["key"], "beauty")
+        self.assertEqual(d("طفلي الصغير", "ملابس وألعاب أطفال", "")["key"], "kids")
+        self.assertEqual(d("x", "y", "ابن العودة مختصة")["key"], "general")
+
     def test_not_seen_never_high_and_every_rule_has_fix(self):
         for u in ("https://salla.sa/al-ahoud-l", "https://skateingstore.zid.store/", "https://salla.sa/sky.roastery"):
             for f in run(u)["findings"]:
@@ -91,6 +100,13 @@ class TestAnalysis(unittest.TestCase):
     def test_out_of_stock_detected(self):
         ids = [f["id"] for f in run("https://salla.sa/sky.roastery")["findings"]]
         self.assertIn("out_of_stock", ids)
+
+    def test_whatsapp_hidden_when_rendered(self):
+        r = n.scan("https://salla.sa/alaman-lltmwr", fetcher=fixture_fetch, api=fixture_api, renderer=fixture_fetch)
+        ids = [f["id"] for f in n.summarize(r, use_ai=False, save_pulse=False)["findings"]]
+        self.assertIn("whatsapp_hidden", ids)
+        raw = [f["id"] for f in run("https://salla.sa/alaman-lltmwr")["findings"]]
+        self.assertNotIn("whatsapp_hidden", raw)  # بلا متصفح لا نجزم
 
     def test_zid_trust_hidden(self):
         ids = [f["id"] for f in run("https://sklxam.zid.store/")["findings"]]

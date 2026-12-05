@@ -94,7 +94,16 @@ class _SafeRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
+def _safe_url(u):
+    p = urllib.parse.urlsplit(u)
+    host = p.netloc if p.netloc.isascii() else p.netloc.encode("idna").decode("ascii")
+    path = urllib.parse.quote(p.path, safe="/%:@!$&'()*+,;=-._~")
+    query = urllib.parse.quote(p.query, safe="=&%+-._~")
+    return urllib.parse.urlunsplit((p.scheme, host, path, query, ""))
+
+
 def fetch(url, timeout=12):
+    url = _safe_url(url)
     _check_public(url)
     opener = urllib.request.build_opener(_SafeRedirect)
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
@@ -180,7 +189,7 @@ def _type_of(d):
 def extract_signals(html, page, base):
     text = " ".join(page.text)
     blob = (text + " " + " ".join(s for s, _ in page.imgs) + " " +
-            " ".join(a for _, a in page.imgs) + " " + html[:300000]).lower()
+            " ".join(a for _, a in page.imgs) + " " + html).lower()
     sig = {}
     sig["title"] = page.title.strip()[:200]
     sig["description"] = (page.meta.get("description") or page.meta.get("og:description") or "").strip()[:400]
@@ -230,7 +239,22 @@ def extract_signals(html, page, base):
     return sig
 
 
-def scan(url, fetcher=fetch, max_products=2):
+def _sitemap_products(base, fetcher):
+    out = []
+    for path in ("/sitemap_products.xml", "/sitemap.xml"):
+        try:
+            xml, _ = fetcher(urllib.parse.urljoin(base, path))
+        except Exception:
+            continue
+        for loc in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml):
+            if re.search(r"/products?/|/p\d+", loc) and loc not in out:
+                out.append(loc)
+        if out:
+            break
+    return out[:30]
+
+
+def scan(url, fetcher=fetch, max_products=3):
     base = normalize_url(url)
     html, final = fetcher(base)
     page = parse(html)
@@ -239,6 +263,8 @@ def scan(url, fetcher=fetch, max_products=2):
     pages = [("home", final, home)]
     plinks = home.pop("_product_links", [])
     home.pop("_text_len", None)
+    if not plinks:
+        plinks = _sitemap_products(final, fetcher)
     for pl in plinks[:max_products]:
         try:
             h2, f2 = fetcher(pl)
@@ -429,6 +455,7 @@ def summarize(result):
         "platform": result["platform"],
         "pages_read": len(pages),
         "pages_failed": len([p for p in result["pages"] if p[0] == "product_failed"]),
+        "errors": [p[2].get("error", "") for p in result["pages"] if p[0] == "product_failed"][:2],
         "findings": findings,
         "limits": ["يعتمد الفحص على الصفحات العامة فقط. «غير ظاهر» لا يعني غير موجود.",
                    "لا يرى الفحص المبيعات ولا العملاء ولا المخزون ولا الخصومات الفعلية: هذه تحتاج ربط المتجر.",

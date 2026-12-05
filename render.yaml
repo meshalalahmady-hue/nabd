@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: nabd
+    runtime: python
+    plan: free
+    startCommand: "python3 server.py"

@@ -5,7 +5,7 @@ import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 
-UA = "Mozilla/5.0 (compatible; NabdBot/0.1; +https://nabd.example)"
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 Nabd/0.2"
 MAX_BYTES = 2_000_000
 
 
@@ -106,7 +106,7 @@ def fetch(url, timeout=12):
     url = _safe_url(url)
     _check_public(url)
     opener = urllib.request.build_opener(_SafeRedirect)
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ar,en;q=0.8"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ar,en;q=0.8", "Accept": "text/html,application/xhtml+xml"})
     with opener.open(req, timeout=timeout) as r:
         raw = r.read(MAX_BYTES)
         ctype = r.headers.get_content_charset() or "utf-8"
@@ -278,7 +278,7 @@ def scan(url, fetcher=fetch, max_products=3):
     home = extract_signals(html, page, final)
     pages = [("home", final, home)]
     plinks = home.pop("_product_links", [])
-    home.pop("_text_len", None)
+    text_len = home.pop("_text_len", 0)
     if not plinks:
         plinks = _sitemap_products(final, fetcher)
     for pl in plinks[:max_products]:
@@ -291,7 +291,7 @@ def scan(url, fetcher=fetch, max_products=3):
             pages.append(("product", f2, s2))
         except Exception as e:  # صفحة منتج واحدة فاشلة لا توقف الفحص
             pages.append(("product_failed", pl, {"error": str(e)[:120]}))
-    return {"url": final, "platform": platform, "pages": pages}
+    return {"url": final, "platform": platform, "pages": pages, "home_html_len": len(html), "home_text_len": text_len}
 
 
 def _bench():
@@ -458,13 +458,17 @@ def analyze(result):
             "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
             "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.", "not_seen", "low")
 
+    for f in out:  # "غير ظاهر" لا يكفي لحكم عالي الأثر
+        if f["confidence"] == "not_seen" and f["impact"] == "high":
+            f["impact"] = "medium"
     order = {"high": 0, "medium": 1, "low": 2}
     out.sort(key=lambda x: (order[x["impact"]], {"seen": 0, "not_seen": 1, "idea": 2}[x["confidence"]]))
     return out
 
 
 def summarize(result):
-    findings = analyze(result)
+    unreadable = result.get("home_text_len", 10**6) < 300 or result.get("home_html_len", 10**6) < 3000
+    findings = [] if unreadable else analyze(result)
     pages = [p for p in result["pages"] if p[0] in ("home", "product")]
     return {
         "url": result["url"],
@@ -473,6 +477,8 @@ def summarize(result):
         "pages_failed": len([p for p in result["pages"] if p[0] == "product_failed"]),
         "errors": [p[2].get("error", "") for p in result["pages"] if p[0] == "product_failed"][:2],
         "findings": findings,
+        "unreadable": unreadable,
+        "unreadable_note": ("الصفحة الرئيسية شبه فارغة في HTML، أي أن المتجر يبني محتواه بجافاسكربت. لا نستطيع الحكم دون متصفح حقيقي، ولهذا لا نعرض ملاحظات." if unreadable else ""),
         "limits": ["يعتمد الفحص على الصفحات العامة فقط. «غير ظاهر» لا يعني غير موجود.",
                    "لا يشغّل الفحص جافاسكربت: ما يُحمَّل بعد فتح الصفحة (قوائم منتجات وبعض البكسلات) قد لا يظهر له.",
                    "لا يرى الفحص المبيعات ولا العملاء ولا المخزون ولا الخصومات الفعلية: هذه تحتاج ربط المتجر.",

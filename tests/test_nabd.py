@@ -49,6 +49,16 @@ class TestConfig(unittest.TestCase):
 
 
 class TestStatus(unittest.TestCase):
+    def test_delivery_time_formats(self):
+        for t in ("التوصيل من 2 إلى 4 أيام عمل", "مدة الشحن: 48 ساعة", "يصلك خلال 3 أيام", "الشحن 3-5 أيام", "توصيل نفس اليوم"):
+            p = n.parse("<p>" + t + "</p>")
+            self.assertTrue(n.extract_signals("<html></html>", p, "https://a.com/", "unknown")["delivery_time_text"], t)
+        for t in ("خصم 20% على 3 منتجات", "اتركها ترتاح 7 إلى 14 أيام بعد التحميص"):
+            p = n.parse("<p>" + t + "</p>")
+            self.assertFalse(n.extract_signals("<html></html>", p, "https://a.com/", "unknown")["delivery_time_text"], t)
+        p = n.parse("<p>خصم 20% على 3 منتجات</p>")
+        self.assertFalse(n.extract_signals("<html></html>", p, "https://a.com/", "unknown")["delivery_time_text"])
+
     def test_parked(self):
         st = n.detect_status("https://x.com/", "https://x.com/", '<script>window._trfd.push({"ap":"parking"})</script>', "")
         self.assertEqual(st["kind"], "parked")

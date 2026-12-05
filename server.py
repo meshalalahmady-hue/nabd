@@ -416,7 +416,14 @@ def extract_signals(html, page, base, platform):
     m = re.search(r"(?:شحن|توصيل)\s+مجاني[^0-9٠-٩]{0,40}?([0-9٠-٩]{2,5})", text)
     sig["free_shipping_threshold"] = _num(m.group(1)) if m else None
     sig["free_shipping_text"] = bool(re.search(r"شحن\s+مجاني|توصيل\s+مجاني|الشحن علينا|free\s+shipping", text, re.I))
-    sig["delivery_time_text"] = bool(re.search(r"(خلال|يصل[^.]{0,20}خلال)\s*[0-9٠-٩]+\s*(ساعة|ساعات|يوم|أيام|ايام)", text))
+    # صيغ مدة التوصيل: «خلال 3 أيام»، «من 2 إلى 4 أيام عمل»، «3-5 أيام»، «مدة الشحن: 48 ساعة»
+    _d = r"[0-9٠-٩]+"
+    _u = r"(?:ساعة|ساعات|يوم|يومين|أيام|ايام|يوم عمل|أيام عمل)"
+    sig["delivery_time_text"] = bool(re.search(
+        r"(?:خلال|يصل[^.]{0,20}خلال)\s*" + _d + r"\s*" + _u
+        + r"|(?:توصيل|التوصيل|شحن|الشحن|يصل|يوصل|يصلك|يوصلك|التسليم|تسليم)[^.]{0,25}?(?:من\s*)?" + _d + r"\s*(?:-|–|إلى|الى|ل)\s*" + _d + r"\s*" + _u
+        + r"|(?:مدة|وقت)\s+(?:التوصيل|الشحن)[^.]{0,30}?" + _d + r"\s*" + _u
+        + r"|توصيل\s+(?:في\s+)?(?:نفس\s+اليوم|خلال\s+يوم)", text))
     sig["subscription_text"] = bool(re.search(r"اشتراك\s+(?:شهري|أسبوعي|دوري)|اشترك\s+(?:في|ب)\s*(?:القهوة|الباقة|التوصيل)|subscribe\s*&\s*save", text, re.I))
     sig["reviews_text"] = bool(re.search(r"تقييم|تقييمات|آراء العملاء|اراء العملاء|reviews?", text, re.I))
     sig["rating_number"] = bool(re.search(r"[1-5][.,٫]\d\s*(?:/\s*5|من\s*5|★)|\(\s*\d+\s*(?:تقييم|reviews?)\s*\)", text, re.I))
@@ -534,7 +541,17 @@ def scan(url, fetcher=fetch, max_products=3, renderer=None, api=fetch_api):
                 pages.append(("product", f2, s2))
             except Exception as e:  # صفحة منتج فاشلة لا توقف الفحص
                 pages.append(("product_failed", pl, {"error": str(e)[:120]}))
-    return {"input": base, "url": final, "platform": platform, "pages": pages, "home_html_len": len(html),
+    # صفحة «الشحن والدفع» العامة في زد: نقرأ منها مدة التوصيل إن كُتبت
+    ship_page = None
+    if platform == "zid" and status["kind"] not in ("parked", "closed"):
+        try:
+            hs, _ = fetcher(store_root(final) + "/shipping-and-payment")
+            ts = " ".join(parse(hs).text)
+            ship_page = {"found": "شركة الشحن" in ts or "مزود الشحن" in ts or "رسوم الشحن" in ts,
+                         "delivery_time": extract_signals(hs, parse(hs), final, platform)["delivery_time_text"]}
+        except Exception:
+            pass
+    return {"ship_page": ship_page, "input": base, "url": final, "platform": platform, "pages": pages, "home_html_len": len(html),
             "home_text_len": len(text), "status": status, "rendered": rendered, "texts": texts, "catalog": catalog}
 
 
@@ -583,7 +600,8 @@ FIX = {
                   "zid": "لوحة زد ← الإعدادات ← SEO: اكتب وصفًا بين 80 و160 حرفًا.",
                   "any": "اكتب وصف الموقع (meta description) بين 80 و160 حرفًا."},
     "no_ga": {"any": "اربط Google Analytics أو Tag Manager من إعدادات الربط في لوحة التحكم، حتى تعرف من أين يأتي زوارك."},
-    "delivery_time": {"any": "اكتب تحت زر الشراء: «يوصلك خلال 2–4 أيام عمل» (حسب شركة الشحن)."},
+    "delivery_time": {"zid": "اكتب المدة في شريط الإعلان أعلى المتجر أو في وصف المنتج: «يوصلك خلال 2–4 أيام عمل داخل السعودية». ويمكن إضافتها لصفحة «الشحن والدفع» من صفحات المتجر.",
+                      "any": "اكتب تحت زر الشراء: «يوصلك خلال 2–4 أيام عمل» (حسب شركة الشحن)."},
     "subscription": {"any": "جرّب باقة اشتراك لمنتج يتكرر شراؤه، وقِس كم عميلًا يشترك خلال شهر قبل التوسع."},
     "newsletter": {"any": "أضف نافذة بسيطة: «خصم 10٪ على أول طلب مقابل رقم جوالك»."},
 }
@@ -765,9 +783,14 @@ def analyze(result, sector, sig):
             _peer(sk, "free_shipping", "تعلن حدًا للشحن المجاني") + "قد يكون مفعّلًا لكنه غير معلن.",
             f"لم نجد نص شحن مجاني في {n} صفحات.", "not_seen", "low", "نسبة الطلبات بشحن مجاني")
 
-    if not _any(pages, "delivery_time_text"):
-        add("delivery_time", "لا يظهر وعد توصيل بمدة محددة", "كتابة مدة التوصيل تقلل سؤال «متى يوصل؟» وتطمئن العميل.",
-            "لا نص «خلال X أيام» في الصفحات المقروءة.", "idea", "medium")
+    sp = result.get("ship_page") or {}
+    if not _any(pages, "delivery_time_text") and not sp.get("delivery_time"):
+        add("delivery_time", "مدة التوصيل لا تظهر قبل الدفع",
+            "إذا كانت المدة تظهر فقط عند اختيار شركة الشحن، فالعميل لا يعرفها إلا في آخر خطوة. "
+            "كتابتها في صفحة المنتج أو أعلى المتجر تجيب على «متى يوصل؟» قبل ما يضيف للسلة.",
+            f"لم نجد مدة توصيل في الصفحة الرئيسية ولا في {max(n - 1, 0)} صفحات منتجات"
+            + ("، وصفحة «الشحن والدفع» فيها الشركات والأسعار بدون مدة" if sp.get("found") else "")
+            + ". صفحة الدفع نفسها لا نراها.", "idea", "medium")
     if sk in ("coffee", "perfume", "beauty") and not _any(pages, "subscription_text"):
         add("subscription", "لا يوجد اشتراك للطلب المتكرر", "منتجاتك تُستهلك وتتكرر، والاشتراك يثبت دخلًا شهريًا. يحتاج اختبارًا.",
             "لا نص اشتراك في الصفحات المقروءة.", "idea", "low", "فاصل إعادة الشراء الفعلي")

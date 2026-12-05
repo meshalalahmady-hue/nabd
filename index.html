@@ -76,7 +76,7 @@ function show(r){var n=r.findings.length,hi=r.findings.filter(function(x){return
 var h='<section class="card"><h2>نتيجة الفحص</h2><div class="kp"><div><small>المنصة</small><strong>'+P[r.platform]+'</strong></div><div><small>صفحات مقروءة</small><strong>'+r.pages_read+'</strong></div><div><small>ملاحظات</small><strong>'+n+(hi?' · '+hi+' مرتفعة الأثر':'')+'</strong></div></div>';
 if(r.pages_read<2)h+='<p class="note">قرأنا الصفحة الرئيسية فقط، فملاحظات المنتجات قد تكون ناقصة.</p>';
 if(r.pages_failed)h+='<p class="note">تعذّر فتح '+r.pages_failed+' صفحات منتجات'+(r.errors&&r.errors[0]?': '+esc(r.errors[0]):'')+'</p>';
-if(!n)h+='<div class="f">لم نجد ملاحظات من الصفحات العامة.</div>';
+if(r.unreadable)h+='<div class="f"><b>لا نستطيع الحكم على هذا المتجر</b><p>'+esc(r.unreadable_note)+'</p></div>';else if(!n)h+='<div class="f">لم نجد ملاحظات من الصفحات العامة.</div>';
 r.findings.forEach(function(x){h+='<div class="f"><b>'+esc(x.title)+'</b><p>'+esc(x.detail)+'</p><div class="ev">الدليل: '+esc(x.evidence)+'</div>'+(x.needs_connection?'<div class="ev">يتأكد بعد الربط من: '+esc(x.needs_connection)+'</div>':'')+'<div class="tags"><span class="t '+x.confidence+'">'+L[x.confidence]+'</span><span class="t imp'+(x.impact==="high"?"-high":"")+'">'+I[x.impact]+'</span></div></div>'});
 h+='</section><section class="limits"><b>حدود هذا الفحص</b><ul>'+r.limits.map(function(l){return'<li>'+esc(l)+'</li>'}).join("")+'</ul><p class="hint" style="margin-top:8px">للتحليل العميق (مسار الشراء، العملاء، الخصومات، المخزون) نحتاج ربط المتجر بموافقتك، وسنضيفه في المرحلة القادمة.</p></section>';
 o.innerHTML=h;o.scrollIntoView({behavior:"smooth"})}

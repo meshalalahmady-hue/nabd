@@ -1,0 +1,1 @@
+{"status": 200, "success": true, "data": [], "fetched_at": "2026-12-05T15:40:49.388Z", "metadata": {"request_id": "e2d10336-daac-4678-8b29-056616ea0996", "index": "products", "cache_hit": false, "took_ms": 30, "search_variant": "legacy", "routing": "1831529"}, "cursor": {"current": 1, "next": null}}

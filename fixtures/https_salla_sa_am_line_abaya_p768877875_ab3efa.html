@@ -1,0 +1,2505 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<!-- بسم الله الرحمن الرحيم -->
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <script type="module" async fetchpriority="low" src="https://salla.sa/.webmcp/bridge.js" data-packs="c2pa,mcp-server-client" data-mcp-url="/mcp"></script><style>
+  /* ===== Loading screen ===== */
+  .content-loading {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.6s ease, visibility 0.6s ease;
+    /* background-color is set inline from the theme setting */
+    /* promote to its own GPU layer so backdrop-filter blur is ready from the
+       first frame (avoids the brief unblurred flash on load) */
+    transform: translateZ(0);
+    will-change: backdrop-filter, opacity;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+  }
+  .content-loading--hidden {
+    opacity: 0;
+    visibility: hidden;
+  }
+  .content-loading .load_img {
+    width: var(--gr-load-size, 200px);
+    max-width: 80vw;
+    height: auto;
+    object-fit: contain;
+    /* elegant fade-up: starts a little below the center (opacity 0) and rises to
+       the exact center as it fades in, then stays */
+    opacity: 0;
+    transform: translateY(28px);
+    animation: grLoadFadeUp 1.6s cubic-bezier(0.22, 0.61, 0.36, 1) 0.1s forwards;
+  }
+  @keyframes grLoadFadeUp {
+    0%   { opacity: 0; transform: translateY(28px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .content-loading .load_img { animation: none; opacity: 1; transform: none; }
+  }
+</style>
+
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">
+  (function () {
+    function hide(loader) {
+      if (!loader || loader.dataset.grHiding === '1') return;
+      loader.dataset.grHiding = '1';
+      loader.classList.add('content-loading--hidden');
+      var done = function () {
+        if (loader.parentNode) loader.parentNode.removeChild(loader);
+        document.body.classList.remove('loading-active');
+      };
+      loader.addEventListener('transitionend', done, { once: true });
+      // fallback if no transition fires
+      setTimeout(done, 800);
+    }
+
+    function init() {
+      var loader = document.querySelector('.content-loading');
+      if (!loader) return;
+      var fixed = loader.dataset.fixed === '1';
+      var seconds = parseFloat(loader.dataset.duration);
+      if (!(seconds > 0)) seconds = 2;
+
+      if (fixed) {
+        // show for a set number of seconds then hide
+        setTimeout(function () { hide(loader); }, seconds * 1000);
+      } else {
+        // hide as soon as the page finishes loading
+        if (document.readyState === 'complete') hide(loader);
+        else window.addEventListener('load', function () { hide(loader); });
+      }
+      // safety net: never let it stick beyond 12s
+      setTimeout(function () { hide(loader); }, 12000);
+    }
+
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
+  })();
+</script>
+
+    <script defer data-cfasync="false" src="https://cdn.assets.salla.network/themes/1379094127/1.34.0/product-card.js"></script>
+    <script defer src="https://cdn.assets.salla.network/themes/1379094127/1.34.0/main-menu.js" type="e8ae858af2dca18ad58c0e26-text/javascript"></script>
+    <script defer src="https://cdn.assets.salla.network/themes/1379094127/1.34.0/add-product-toast.js" type="e8ae858af2dca18ad58c0e26-text/javascript"></script>
+    
+       
+
+
+
+
+
+    <script data-cfasync="false">
+        window.header_is_sticky = ""
+        window.imageZoom = "1"
+         window.card_hieght = "25"
+         window.card_number = ""
+         window.card_hover_image = ""
+        window.enable_add_product_toast = ""
+        window.can_access_wallet = false
+    </script>
+    
+    <script type="importmap">
+    {
+        "imports": {
+            "lit": "https://cdn.assets.salla.network/static/lit/3.3.3/lit.js",
+            "lit/": "https://cdn.assets.salla.network/static/lit/3.3.3/",
+            "lit-html": "https://cdn.assets.salla.network/static/lit/3.3.3/lit-html/lit-html.js",
+            "lit-html/": "https://cdn.assets.salla.network/static/lit/3.3.3/lit-html/",
+            "lit-element": "https://cdn.assets.salla.network/static/lit/3.3.3/lit-element/lit-element.js",
+            "lit-element/": "https://cdn.assets.salla.network/static/lit/3.3.3/lit-element/",
+            "@lit/reactive-element": "https://cdn.assets.salla.network/static/lit/3.3.3/reactive-element/reactive-element.js",
+            "@lit/reactive-element/": "https://cdn.assets.salla.network/static/lit/3.3.3/reactive-element/"
+        }
+    }
+</script>
+<link rel="modulepreload" href="https://cdn.salla.network/js/twilight/3.0.85/twilight.esm.js" crossorigin>
+
+<link rel="preconnect" href="https://cdn.assets.salla.network" />
+<link rel="preconnect" href="https://cdn.salla.network" />
+<!-- theme color -->
+<meta name="msapplication-navbutton-color" content="#aed8e0">
+<meta name="apple-mobile-web-app-status-bar-style" content="#aed8e0">
+
+<!-- fav icon -->
+<link rel="icon" type="image/png" href="https://cdn.salla.sa/gREGa/X4d9LSlQXTLyCLCE2EXW3nsekRa781D4hYwgzlSw.jpg" />
+<link rel="apple-touch-icon-precomposed" href="https://cdn.salla.sa/gREGa/X4d9LSlQXTLyCLCE2EXW3nsekRa781D4hYwgzlSw.jpg">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="https://cdn.salla.sa/gREGa/X4d9LSlQXTLyCLCE2EXW3nsekRa781D4hYwgzlSw.jpg">
+
+<meta name="_token" content="DZHV4XTLaadSfsQ8dw55oDJR7HQsgRHQILMCy3KJ">
+
+<script data-cfasync="false">
+    
+    window.salla = window.Salla = window.Salla || {};
+    Salla.onReady = Salla.onReady || function (callback) {
+        return new Promise(function (resolve) {
+            return Salla.status == 'ready'
+                ? resolve(callback ? callback(salla.config.all()) : salla.config.all())
+                : window.addEventListener('twilight::initiated', function (config) { resolve(callback ? callback(config.detail) : config.detail) }, { once: true });
+        });
+    };
+</script>
+<style>
+    salla-hook {
+        all: unset;
+        display: none;
+    }
+</style>
+
+
+
+
+<script data-cfasync="false" async src="https://cdn.salla.network/js/twilight/3.0.85/twilight.esm.js" type="module" crossorigin></script>
+
+    <title>سجى | Am.line.abaya</title>
+<meta name="description" content="متجر متخصص في بيع العبايات لايوجد استبدال او استرجاع الا في حال وجود عيب مصنعي ،، مدة تنفيذ الطلب ٧ الى ١٥ يوم">
+<meta property="store:published_time" content="2022-03-31T19:35:52+03:00">
+<link rel="canonical" href="https://salla.sa/am.line.abaya/سجى/p768877875">
+<link rel="alternate" hreflang="ar" href="https://salla.sa/am.line.abaya/سجى/p768877875">
+<meta property="og:description" content="متجر متخصص في بيع العبايات لايوجد استبدال او استرجاع الا في حال وجود عيب مصنعي ،، مدة تنفيذ الطلب ٧ الى ١٥ يوم">
+<meta property="og:title" content="سجى | Am.line.abaya">
+<meta property="og:type" content="product">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="Am.line.abaya">
+<meta property="og:url" content="https://salla.sa/am.line.abaya/سجى/p768877875">
+<meta property="og:image" content="https://cdn.salla.sa/gREGa/483a3fe3-dd86-415c-a25a-3c25e45351fb-333.251953125x500-ZKsRaDpMmvEng17ske4YCfEqpAcJQd478keRLzQE.jpg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="300">
+<meta property="product:pretax_price:amount" content="429">
+<meta property="product:pretax_price:currency" content="SAR">
+<meta property="product:price:amount" content="429">
+<meta property="product:price:currency" content="SAR">
+<meta property="product:sale_price:amount" content="429">
+<meta property="product:sale_price:currency" content="SAR">
+<meta property="product:brand" content="Am.line.abaya">
+<meta property="product:availability" content="in stock">
+<meta property="product:condition" content="new">
+<meta property="product:retailer_item_id" content="768877875">
+<meta property="product:category" content="Abayat,Abayat,Winter,New Collection,Best Seller">
+
+<meta name="twitter:description" content="متجر متخصص في بيع العبايات لايوجد استبدال او استرجاع الا في حال وجود عيب مصنعي ،، مدة تنفيذ الطلب ٧ الى ١٥ يوم">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="سجى | Am.line.abaya">
+<meta name="twitter:url" content="https://salla.sa/am.line.abaya/سجى/p768877875">
+<meta name="twitter:image" content="https://cdn.salla.sa/gREGa/483a3fe3-dd86-415c-a25a-3c25e45351fb-333.251953125x500-ZKsRaDpMmvEng17ske4YCfEqpAcJQd478keRLzQE.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Am.line.abaya","description":"متجر متخصص في بيع العبايات لايوجد استبدال او استرجاع الا في حال وجود عيب مصنعي ،، مدة تنفيذ الطلب ٧ الى ١٥ يوم","url":"https://salla.sa/am.line.abaya","logo":"https://cdn.salla.sa/gREGa/X4d9LSlQXTLyCLCE2EXW3nsekRa781D4hYwgzlSw.jpg"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"سجى | Am.line.abaya","description":"متجر متخصص في بيع العبايات لايوجد استبدال او استرجاع الا في حال وجود عيب مصنعي ،، مدة تنفيذ الطلب ٧ الى ١٥ يوم","url":"https://salla.sa/am.line.abaya/سجى/p768877875"}</script>        <link rel="dns-prefetch" href="https://cdn.lordicon.com">
+    <link rel="stylesheet" href="https://cdn.assets.salla.network/themes/1379094127/1.34.0/app.css">
+    <link rel="stylesheet" href="https://cdn.salla.sa/themes/custom_fonts/74991224/thmanyahh.css"/>
+    <link rel="stylesheet" href="https://cdn.salla.network/fonts/sallaicons.css?v=2.0.5"/>
+            <style>
+        :root {
+            --font-main: 'thmanyahh';
+                                                                                                                                                    --color-primary: #3d3d3d;
+            --color-primary-dark: color-mix(in srgb, #3d3d3d, #000 18%);
+            --color-primary-light: color-mix(in srgb, #3d3d3d, #fff 18%);
+            --color-primary-reverse: #ffffff;
+                        --color-footer-bg: #3d3d3d;
+            --color-footer-bg-light: #3d3d3dCC ;
+            --color-footer-text: #ffffff;
+            --theme_bg_color: #ffffff;
+            --card_hieght: 25;
+            --card-border-radius: 10;
+            --color-header-bg:#ffffff;
+            --color-header-text: #000000;
+            --gr-card-border-color: #ECECEC;
+            --gr-card-add-bg: #000000;
+        }
+        /* logical alignment helpers (mirror automatically with dir=rtl/ltr) */
+        .gr-text-start { text-align: start !important; }
+        .gr-text-end { text-align: end !important; }
+        /* directional arrows are drawn pointing for RTL; mirror them in LTR */
+        [dir="ltr"] .gr-btn__icon,
+        [dir="ltr"] .gr-nav-btn svg,
+        [dir="ltr"] .announcement-bar__arrow svg,
+        [dir="ltr"] .gr-ps__more svg,
+        [dir="ltr"] .gr-tp__more svg { transform: scaleX(-1); }
+        /* gr-btn slide-fill enters from the inline-start: off-right in RTL,
+           off-left in LTR (transforms are physical, so flip the LTR start) */
+        [dir="ltr"] .gr-btn::before { transform: translateX(-100%); }
+        [dir="ltr"] .gr-btn--transparent:hover::before { transform: translateX(0); }
+        /* main-banner button slide-fill: same flip in LTR */
+        [dir="ltr"] .GR-MAINBANER .button::before { transform: translateX(-100%); }
+        [dir="ltr"] .GR-MAINBANER .button:hover::before { transform: translateX(0%); }
+        /* cart count badge: in LTR it sat on the user avatar (cart's left neighbour);
+           pin it to the cart's outer (right) corner like RTL does */
+        [dir="ltr"] .s-cart-summary-count { left: auto !important; right: -15px !important; }
+
+        /* product-card (+) add button: Salla buttons dim on hover by default — keep it
+           fully opaque so only the + rotate effect happens (no opacity change on hover) */
+        .product-card__addToCart salla-button,
+        .product-card__addToCart .s-button-element,
+        .product-card__addToCart .s-button-btn,
+        .product-card__addToCart button,
+        .product-card__addToCart salla-button:hover,
+        .product-card__addToCart .s-button-element:hover,
+        .product-card__addToCart .s-button-btn:hover,
+        .product-card__addToCart button:hover { opacity: 1 !important; }
+                .wishlist-wrapper{
+            display:none !important;
+        } 
+        
+                
+        /* always use the corner + button; never the full-width bottom button */
+        .btn_mob{
+            display:none;
+        }
+
+        .main_margin{
+            margin-bottom:0;
+            margin-top:0;
+            margin-bottom: 42px ;
+
+        }
+        /* per-section switch: hide the slider/paging arrows entirely (all screens) */
+        .gr-hide-arrows .gr-ps__nav,
+        .gr-hide-arrows .gr-tp__nav,
+        .gr-hide-arrows .gr-sp__nav,
+        .gr-hide-arrows .shop-look__nav { display: none !important; }
+        /* per-section switch: hide the slider/paging arrows on mobile only */
+        @media (max-width: 767px){
+            .gr-hide-arrows-m .gr-ps__nav,
+            .gr-hide-arrows-m .gr-tp__nav,
+            .gr-hide-arrows-m .gr-sp__nav,
+            .gr-hide-arrows-m .shop-look__nav { display: none !important; }
+        }
+        /* redesigned sections use .gr-section padding (not .main_margin); drive it
+           from the same section-spacing settings so the controls actually work */
+        .gr-section{ padding-top: 42px; padding-bottom: 42px; }
+        @media(min-width: 768px){
+            .gr-section{ padding-top: 64px; padding-bottom: 64px; }
+        }
+        @media(min-width: 767px){
+            .main_margin{
+                margin-bottom: 64px;
+
+            }
+            .fix{
+
+            }
+        }
+             @media (max-width:640px) {
+        .GR-WHATSAPP.GR-single{
+          bottom:120px !important;
+        } 
+        }
+            </style>
+        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"سجى","sku":"768877875","offers":{"@type":"Offer","url":"https://salla.sa/am.line.abaya/سجى/p768877875","availability":"https://schema.org/InStock","price":429,"priceCurrency":"SAR","validFrom":"2026-12-05T00:00:00+03:00","priceValidUntil":"2027-01-05T18:40:46+03:00","seller":{"@type":"Organization","name":"Am.line.abaya"},"priceSpecification":{"@type":"UnitPriceSpecification","price":429,"priceCurrency":"SAR","valueAddedTaxIncluded":false},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":["SA"]}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","merchantReturnLink":"https://salla.sa/am.line.abaya/redirect/pages/return_policy","applicableCountry":["SA"]}},"image":["https://cdn.salla.sa/gREGa/57daddbd-c5e4-4613-bd5f-79ff8ac89521-666.50390625x1000-ZKsRaDpMmvEng17ske4YCfEqpAcJQd478keRLzQE.jpg","https://cdn.salla.sa/gREGa/9e382ebf-2891-47a9-b22c-39229dca1dba-562.5x1000-h5DRJONUVSBg8mMhq7pi6YzeUGAo5lJabu6tEQuN.jpg","https://cdn.salla.sa/gREGa/720af892-fdb3-4d51-8f55-7ee15bc3dcce-562.255859375x1000-LP0LKvvOmmqZa44Fmi3tPgnetjx1OPQxjk487QQo.jpg","https://cdn.salla.sa/gREGa/5fbe715a-236a-4b9a-854e-d8f5b544d711-666.50390625x1000-WVGNjH4A2XBgH3DdZg2b2YEEUaqCbrSvKCTpsaAL.jpg"]}]}</script><script type="e8ae858af2dca18ad58c0e26-text/javascript">
+window.dataLayer = window.dataLayer || [];
+window.dataLayer.push({"event":"detail","ecommerce":{"currencyCode":"SAR","exchangeRate":"1","event_id":"f124465afc949ffa82d6facc78423e6778f090ed","detail":{"products":[{"id":768877875,"name":"سجى","categories":[{"id":2163839,"name":"Abayat"},{"id":2163842,"name":"Abayat"},{"id":11218025,"name":"Winter"},{"id":12004616,"name":"New Collection"},{"id":12004618,"name":"Best Seller"}],"category":"Abayat\/Abayat\/Winter\/New Collection\/Best Seller","price":429,"quantity":1,"variant":"","brand":"","image":"https:\/\/cdn.salla.sa\/gREGa\/483a3fe3-dd86-415c-a25a-3c25e45351fb-333.251953125x500-ZKsRaDpMmvEng17ske4YCfEqpAcJQd478keRLzQE.jpg"}]}},"page":{"fingerprint":"6b1f0d49933fbfc74b73d6a4bb4be4ea61b96451","pageName":"productShow","mobileApp":0,"referrer":"https:\/\/salla.sa","theme":618326719},"store":{"store":"am.line.abaya","facebook_pixel_id":null,"google_analytics_id":null,"snapchat_pixel_id":null},"customer":{"isGuest":true}});
+</script>
+    <script type="e8ae858af2dca18ad58c0e26-text/javascript">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-TGFC6FV');
+
+            // Create a Proxy to watch for changes in the array
+            window.dataLayer = new Proxy(window.dataLayer, {
+                set(target, property, value) {
+                    // Perform the default array behavior (setting the value)
+                    target[property] = value;
+
+                    // Check if the added value is the target value
+                    if (typeof value === 'object') {
+                        ['form_data', 'data', 'gateway', 'config', 'request', 'headers']
+                            .forEach(data=>{value.hasOwnProperty(data) && delete value[data]})
+                    }
+
+                    // Return true to indicate that the value was successfully set
+                    return true;
+                }
+            });
+</script>
+</head>
+<body id="app" class="overflow-x-hidden product-single salla-618326719 color-mode-dark rtl font-thmanyahh   footer-is-light
+   topnav-is-dark
+   is-sticky-product-bar
+   shrink-sec-titles
+  
+  
+   hide-card-rating
+  ">
+  
+
+  	<!-- Loading screen -->
+                                                            <div class="content-loading"
+             data-fixed="0"
+             data-duration="2"
+             style="background-color: #ffffff; background-color: color-mix(in srgb, #ffffff 50%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); --gr-load-size: 200px;">
+            <img
+            fetchpriority="high"
+            class="load_img"
+            loading="eager"
+            src="https://cdn.files.salla.network/theme/74991224/9b9e048b-cbb1-40c7-8916-08c646bc9d20_272x284.png"
+            alt="Am.line.abaya"
+            />
+        </div>
+    <noscript>
+    To get full functionality of this site you need to enable JavaScript. Here is how
+    <a href="https://www.enable-javascript.com/" rel="noreferrer"
+       target="_blank">To enable JavaScript on webpage</a>.
+</noscript>
+
+<div class="app-inner flex flex-col min-h-full bg-storeBG has-pattern overflow-hidden" >
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TGFC6FV"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<salla-advertisement></salla-advertisement><salla-hook name="body:start"></salla-hook>    
+
+            
+
+
+
+
+
+
+    
+<header class="   store-header overflow-hidden hheader w-full logo-layout-right gr-burger-mode"  >
+  
+  <style>
+  /* Announcement bar — layout two (marquee). CSS-only seamless loop:
+     many identical .marquee-content copies, wrapper animated translateX(-50%). */
+.main-top-marquee .marquee-wrapper,
+.main-top-marquee .marquee-content {
+  width: max-content;
+}
+.main-top-marquee .wraper-margin {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.main-top-marquee .marquee-wrapper {
+  animation: top-marquee-scroll var(--speeed, 10s) linear infinite;
+}
+.main-top-marquee .marquee-wrapper.is-reverse {
+  animation-direction: reverse;
+}
+.main-top-marquee:hover .marquee-wrapper {
+  animation-play-state: paused;
+}
+@keyframes top-marquee-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+    /* ===== الهيدر غير المدمج (خلفية صلبة) ===== */
+.store-header {
+  --gr-icon-color: #000000;
+}
+  #mainnav{
+  background-color:#ffffff;
+}
+.store-header #mainnav *, .store-header #mainnav .header-icons *{
+  color:#000000;
+}
+/* حالة التمرير لأسفل (مثبّت) في الوضع غير المدمج: خلفية صلبة بدل الشفافية/الضبابية + ألوان قابلة للتخصيص */
+.main-nav-container.fixed-pinned {
+  --gr-icon-color: #000000;
+}
+.main-nav-container.fixed-pinned .inner {
+  background-color: #ffffff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.main-nav-container.fixed-pinned .inner *,
+.main-nav-container.fixed-pinned .inner .header-icons * {
+  color: #000000 !important;
+}
+.main-nav-container.fixed-pinned .border-white {
+  border-color: #000000 !important;
+}
+
+
+    .store-header {
+    --gr-icon-color: #000000;
+  }
+  .store-header #mainnav *, .store-header #mainnav .header-icons *{
+    color: #000000 !important;
+  }
+  .store-header #mainnav {
+    background-color: #ffffff;
+  }
+  
+
+</style>
+
+
+
+
+
+ 
+          <style>
+    
+    
+                    
+        
+    
+      .top-navbar{
+        background-color: #f6f6f6;
+
+      }
+
+                              .top-navbar *{
+        color:  #000000 ;
+
+      }
+
+
+
+    </style>
+    <div class="top-navbar" 
+     >
+      <div class="container flex justify-between">
+        <div class="flex-1 flex items-center gap-2">
+                                <salla-menu source="footer" topnav></salla-menu>
+          
+                    <div class="header-buttons flex items-center gap-5 font-normal" >
+                      </div>
+
+                            </div>
+
+        <salla-contacts is-header></salla-contacts>
+      </div>
+    </div>
+  
+              
+                    
+  <div id="mainnav" class="main-nav-container h-unset custom-header-main flex items-center">
+    <div class="inner bg-inherit">
+      <div class="container">
+        <div class="header-buttons grey-header-layout flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between lg:gap-6" >
+          <div class="header-left flex items-center gap-3 w-full lg:w-auto lg:justify-start" >
+            <div class="gr-burger-cluster lg:hidden flex-1 flex items-center gap-3 justify-start">
+              <a class="open-menu mburger mburger--collapse leading-none" href="#mobile-menu" aria-label="Open-menu">
+                <span class="grey-header-icon grey-header-icon--burger" style="--gr-icon-src:url('https://cdn.assets.salla.network/themes/1379094127/1.34.0/images/header/hamburger.svg')" aria-hidden="true"></span>
+              </a>
+              <button class="!p-0 !gap-0" onclick="if (!window.__cfRLUnblockHandlers) return false; salla.event.dispatch('search::open')" aria-label="common.elements.search" data-cf-modified-e8ae858af2dca18ad58c0e26-="">
+                <span class="grey-header-icon" style="--gr-icon-src:url('https://cdn.assets.salla.network/themes/1379094127/1.34.0/images/header/search.svg')" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="header-logo-mobile flex-1 flex justify-center lg:hidden">
+              <a class="navbar-brand" href="https://salla.sa/am.line.abaya">
+                <img fetchpriority="high" width="100%" height="100%" loading="eager" src="https://cdn.files.salla.network/theme/74991224/9b9e048b-cbb1-40c7-8916-08c646bc9d20_272x284.png" alt="Am.line.abaya logo" class="main-logo ">
+                                                  <h2 class="sr-only">Am.line.abaya</h2>
+                              </a>
+            </div>
+            <div class="header-icons flex items-center gap-4 ml-auto lg:ml-0 flex-1 justify-end" >
+                          <button class="!p-0 !gap-0 hidden lg:block" onclick="if (!window.__cfRLUnblockHandlers) return false; salla.event.dispatch('search::open')" aria-label="common.elements.search" data-cf-modified-e8ae858af2dca18ad58c0e26-="">
+                <span class="grey-header-icon" style="--gr-icon-src:url('https://cdn.assets.salla.network/themes/1379094127/1.34.0/images/header/search.svg')" aria-hidden="true"></span>
+              </button>
+                              <button class="header-btn login-user !gap-0 !p-0" aria-label="common.elements.login" onclick="if (!window.__cfRLUnblockHandlers) return false; salla.event.dispatch('login::open')" data-cf-modified-e8ae858af2dca18ad58c0e26-="">
+                  <span class="grey-header-icon" style="--gr-icon-src:url('https://cdn.assets.salla.network/themes/1379094127/1.34.0/images/header/profile.svg')" aria-hidden="true"></span>
+                </button>
+                            <salla-cart-summary >
+                <span slot="icon" class="grey-header-icon grey-header-icon--cart" style="--gr-icon-src:url('https://cdn.assets.salla.network/themes/1379094127/1.34.0/images/header/cart.svg')" aria-hidden="true"></span>
+              </salla-cart-summary>
+            </div>
+          </div>
+
+          <div class="header-center hidden lg:flex flex-1 justify-center" >
+            <a class="navbar-brand" href="https://salla.sa/am.line.abaya" >
+              <img fetchpriority="high" width="100%" height="100%" loading="eager" src="https://cdn.files.salla.network/theme/74991224/9b9e048b-cbb1-40c7-8916-08c646bc9d20_272x284.png" alt="Am.line.abaya logo" class="main-logo ">
+                                            <h2 class="sr-only">Am.line.abaya</h2>
+                          </a>
+          </div>
+
+          <div class="header-right hidden lg:flex items-center justify-end" >
+            <custom-main-menu></custom-main-menu>
+          </div>
+
+                    <div class="header-below-right items-center gap-5" >
+            <button type="button" class="gr-below-globe !p-0 !gap-0" onclick="if (!window.__cfRLUnblockHandlers) return false; salla.event.dispatch('localization::open')" aria-label="common.elements.language" data-cf-modified-e8ae858af2dca18ad58c0e26-="">
+              <i class="sicon-world grey-header-globe"></i>
+            </button>
+            <button type="button" class="gr-below-search !p-0 !gap-0" onclick="if (!window.__cfRLUnblockHandlers) return false; salla.event.dispatch('search::open')" aria-label="common.elements.search" data-cf-modified-e8ae858af2dca18ad58c0e26-="">
+              <span class="grey-header-icon" style="--gr-icon-src:url('https://cdn.assets.salla.network/themes/1379094127/1.34.0/images/header/search.svg')" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+
+
+<style>
+  
+ 
+  @media (max-width: 1024px) {
+    .header-buttons {
+      width: 100%;
+      justify-content: space-between;
+    }
+    
+    .navbar-brand {
+      margin: 0 auto;
+    }
+    
+    
+    .header-search,
+    .s-cart-summary-content {
+      display: none !important;
+    }
+    
+    
+    .sidebar {
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+    
+    .sidebar ul li a {
+      font-size: 16px;
+    }
+  }
+
+  .main-nav-container .header-buttons {
+    gap: 16px;
+  }
+
+  /* الأيقونات أصبحت عناصر mask قابلة للتلوين بأي لون عبر background-color،
+     ويتحكم بها المتغير --gr-icon-color الذي يُضبط حسب حالة/وضع الهيدر. */
+  .grey-header-icon {
+    width: 26px;
+    height: 26px;
+    display: block;
+    background-color: var(--gr-icon-color, #ffffff);
+    -webkit-mask: var(--gr-icon-src) no-repeat center / contain;
+    mask: var(--gr-icon-src) no-repeat center / contain;
+    transition: background-color 0.3s ease-in-out;
+  }
+
+  /* right-side icon cluster — hidden by default, only shown in "categories below logo" mode */
+  .header-below-right { display: none; gap: 18px; }
+  .grey-header-globe { font-size: 22px; line-height: 1; display: inline-block; color: var(--gr-icon-color, inherit); }
+
+  .grey-header-icon--cart {
+    width: 28px;
+    height: 28px;
+  }
+
+  .grey-main-menu--desktop {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none;
+  }
+
+  .grey-desktop-menu {
+    display: none !important;
+  }
+
+  .grey-main-menu--desktop .grey-main-menu__item {
+    position: relative;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .grey-main-menu--desktop .grey-main-menu__link {
+    position: relative;
+    min-height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0 4px 6px !important;
+    border-radius: 0 !important;
+    color: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: opacity 0.2s ease, color 0.2s ease;
+  }
+
+  /* underline-on-hover — under the word only, grows from the language's start edge */
+  .grey-main-menu--desktop .grey-main-menu__link > span { position: relative; }
+  .grey-main-menu--desktop .grey-main-menu__link > span::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    right: 0;
+    height: 1.5px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right; /* RTL default */
+    transition: transform 0.25s ease;
+  }
+  [dir="ltr"] .grey-main-menu--desktop .grey-main-menu__link > span::after { transform-origin: left; }
+  .grey-main-menu--desktop .grey-main-menu__link:hover,
+  .grey-main-menu--desktop .grey-main-menu__item:hover > .grey-main-menu__link {
+    opacity: 1;
+    background: transparent !important;
+  }
+  .grey-main-menu--desktop .grey-main-menu__item:hover > .grey-main-menu__link > span::after {
+    transform: scaleX(1);
+  }
+
+  /* chevron points down, stays put on hover, with a little breathing room */
+  .grey-main-menu__chevron {
+    width: 6px;
+    height: 6px;
+    display: inline-block;
+    margin-inline-start: 4px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg) translateY(-2px);
+    opacity: 0.75;
+  }
+
+  /* mobile: keep only the search next to the burger; hide the one in the icons cluster */
+  @media (max-width: 1023px) {
+    .header-icons button[onclick*="search::open"] { display: none !important; }
+  }
+
+  /* sale link stars — one above, one below (diagonal) */
+  .grey-main-menu--desktop .gr-menu-sale > .grey-main-menu__link { position: relative; overflow: visible; }
+  .grey-main-menu--desktop .gr-menu-star { position: absolute; opacity: .9; pointer-events: none; }
+  .grey-main-menu--desktop .gr-menu-sale .gr-menu-star:first-child { top: -1px; inset-inline-start: -3px; }
+  .grey-main-menu--desktop .gr-menu-sale .gr-menu-star:last-child { bottom: -3px; inset-inline-end: -3px; }
+
+  /* keep root items at their natural height so the dropdown opens right under the
+     text (not pushed down by a stretched item in the below-logo bar) */
+  .grey-main-menu--desktop { align-items: center; }
+  .grey-main-menu--desktop > .grey-main-menu__item { align-self: center; }
+
+  .grey-main-menu--desktop .grey-main-menu__dropdown {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    z-index: 80;
+    min-width: 224px;
+    padding: 10px;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 14px;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.13);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  }
+  /* invisible hover bridge so the small gap doesn't drop the hover */
+  .grey-main-menu--desktop .grey-main-menu__dropdown::before {
+    content: "";
+    position: absolute;
+    top: -6px; right: 0; left: 0;
+    height: 6px;
+  }
+
+  .grey-main-menu--desktop .grey-main-menu__item:hover > .grey-main-menu__dropdown,
+  .grey-main-menu--desktop .grey-main-menu__item:focus-within > .grey-main-menu__dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .grey-main-menu--desktop .grey-main-menu__dropdown-list {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 2px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    list-style: none;
+  }
+
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__item,
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__sub-item {
+    display: block !important;
+    width: 100%;
+  }
+
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__link {
+    width: 100%;
+    min-height: 38px;
+    justify-content: space-between;
+    padding: 9px 12px !important;
+    border-radius: 9px;
+    color: #333 !important;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: start;
+    transition: background .2s ease, color .2s ease, padding-inline-start .2s ease;
+  }
+
+  /* نص عناصر القائمة المنسدلة يكون داخل <span>، وقاعدة "#mainnav *" (لون نص
+     الهيدر) تلوّنه مباشرةً فيتغلب على اللون المُورَّث من <a>. لذلك نفرض اللون
+     الداكن على الـ span نفسه حتى لا يظهر أبيض على خلفية القائمة البيضاء. */
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__link,
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__link span,
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__dropdown-list a,
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__dropdown-list a span {
+    color: #333 !important;
+  }
+
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__link:hover,
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__link:hover span {
+    opacity: 1;
+    color: #000 !important;
+    background: transparent !important;
+  }
+  /* dropdown hover underline — only as wide as the word, with a gap from the text */
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__link > span::after {
+    bottom: -7px;
+  }
+
+  .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__dropdown {
+    top: -8px;
+    right: calc(100% + 8px);
+  }
+
+
+  @media (min-width: 1024px) {
+    .grey-desktop-menu {
+      display: block !important;
+    }
+
+    /* مسافة بسيطة فوق وتحت الهيدر في الديسكتوب */
+    #mainnav {
+      padding-block: 5px;
+    }
+
+    .main-nav-container {
+      min-height: 72px;
+    }
+
+    .main-nav-container .inner,
+    .main-nav-container .container {
+      min-height: 72px;
+    }
+
+    .main-nav-container .header-buttons {
+      flex-direction: row-reverse;
+      gap: 24px;
+    }
+
+    .main-nav-container .header-buttons.grey-header-layout {
+      width: 100%;
+      min-height: 72px;
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: 24px;
+      flex-direction: unset;
+      direction: ltr;
+    }
+  
+    .main-nav-container .grey-header-layout .header-left,
+    .main-nav-container .grey-header-layout .header-right {
+      align-items: center;
+      gap: 16px;
+    }
+
+    .main-nav-container .grey-header-layout .header-left {
+      grid-column: 1;
+      justify-self: start;
+      width: auto !important;
+      flex: none !important;
+      direction: rtl;
+    }
+  
+    .main-nav-container .grey-header-layout .header-center {
+      grid-column: 2;
+      display: flex;
+      justify-content: center;
+      justify-self: center;
+      flex: none !important;
+      width: auto;
+    }
+
+    .main-nav-container .grey-header-layout .header-right {
+      grid-column: 3;
+      justify-self: end;
+      justify-content: flex-end;
+      min-width: 0;
+      direction: rtl;
+    }
+
+    .main-nav-container .grey-header-layout .header-icons {
+      margin: 0 !important;
+      flex: none !important;
+      justify-content: flex-start;
+      gap: 18px;
+    }
+
+    .main-nav-container .grey-header-layout .navbar-brand {
+      margin: 0;
+    }
+
+    .main-nav-container .grey-header-layout .navbar-brand img {
+      max-height: 38px;
+      max-width: 130px;
+      object-fit: contain;
+    }
+
+    .main-nav-container .grey-header-layout custom-main-menu {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* ===== BURGER MODE (default): break the categories grid into a flex row
+       (burger+search start / logo center / icons end) and hide the inline
+       categories menu. Categories live in the side drawer instead. ===== */
+    .gr-burger-mode .main-nav-container .header-buttons.grey-header-layout {
+      display: flex !important;
+      direction: inherit !important;
+      grid-template-columns: none !important;
+      justify-content: space-between !important;
+    }
+    .gr-burger-mode .main-nav-container .grey-header-layout .header-left {
+      width: 100% !important;
+      flex: 1 1 auto !important;
+      justify-self: stretch !important;
+      grid-column: auto !important;
+      direction: inherit !important;
+      justify-content: space-between !important;
+    }
+    .gr-burger-mode .main-nav-container .grey-header-layout .gr-burger-cluster {
+      display: flex !important; flex: 1 1 0% !important; justify-content: flex-start !important;
+    }
+    .gr-burger-mode .main-nav-container .grey-header-layout .header-logo-mobile {
+      display: flex !important; flex: 1 1 0% !important; justify-content: center !important;
+    }
+    .gr-burger-mode .main-nav-container .grey-header-layout .header-icons {
+      flex: 1 1 0% !important; justify-content: flex-end !important; margin: 0 !important;
+    }
+    .gr-burger-mode .header-center { display: none !important; }
+    .gr-burger-mode .header-right { display: none !important; }
+    .gr-burger-mode .header-icons button[onclick*="search::open"] { display: none !important; }
+
+    /* When scrolled (pinned), the JS swaps the header to gr-burger-mode so the exact
+       burger layout above applies; the chosen mode is restored at the top. */
+
+    .main-nav-container .grey-header-layout .grey-main-menu--desktop {
+      justify-content: flex-start;
+      gap: 14px;
+      row-gap: 2px;
+      flex-wrap: wrap;
+      white-space: nowrap;
+    }
+    /* beside mode: keep breathing room next to the logo so the menu wraps
+       instead of crowding it on medium screens */
+    .gr-cats-mode .main-nav-container .grey-header-layout .header-right {
+      padding-inline: 24px;
+    }
+
+    /* ===== CATEGORIES BELOW LOGO mode: icons + logo on row 1, categories bar
+       centered on row 2 ===== */
+    .gr-cats-below-mode .main-nav-container .header-buttons.grey-header-layout {
+      display: grid !important;
+      grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+      grid-template-rows: auto auto;
+      align-items: center;
+      column-gap: 24px;
+      row-gap: 5px !important; /* override the base `gap:24px` shorthand's row part */
+      direction: ltr;
+    }
+    .gr-cats-below-mode .grey-header-layout .header-left  { grid-column: 1; grid-row: 1; justify-self: start;  width: auto !important; flex: none !important; direction: rtl; }
+    .gr-cats-below-mode .grey-header-layout .header-center{ grid-column: 2; grid-row: 1; justify-self: center; display: flex !important; flex: none !important; }
+    .gr-cats-below-mode .grey-header-layout .header-right {
+      grid-column: 1 / -1; grid-row: 2; justify-self: stretch;
+      width: 100%; direction: rtl;
+      border-top: 1px solid rgba(0,0,0,.06);
+    }
+    .gr-cats-below-mode .grey-header-layout custom-main-menu { width: 100%; }
+    .gr-cats-below-mode .grey-header-layout .grey-main-menu--desktop {
+      justify-content: center !important;
+      flex-wrap: wrap;
+    }
+    .gr-cats-below-mode .header-icons { justify-content: flex-start !important; }
+    /* split the icons: cart + account on the left, globe + search on the right */
+    .gr-cats-below-mode .grey-header-layout .header-below-right {
+      display: flex !important;
+      grid-column: 3; grid-row: 1;
+      justify-self: end;
+      align-items: center;
+      direction: rtl;
+    }
+    .gr-cats-below-mode .header-icons > div,                              /* language/currency pills */
+    .gr-cats-below-mode .header-icons > button[onclick*="search::open"]  /* the icons-cluster search */
+      { display: none !important; }
+
+    .main-nav-container .grey-header-layout .grey-main-menu--desktop li.root-level a {
+      padding-top: 0 !important;
+      padding-bottom: 0 !important;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .main-nav-container .grey-header-layout .carn,
+    .main-nav-container .grey-header-layout .lang {
+      border: 0 !important;
+      padding: 0 !important;
+      border-radius: 0 !important;
+    }
+
+
+  }
+
+
+  @media (max-width: 1024px) {
+    .main-nav-container .header-buttons {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .main-nav-container .header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .main-nav-container .header-logo-mobile {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .main-nav-container .header-icons {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+  }
+
+  .header-fixed {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 50;
+  }
+
+  salla-user-menu {
+    @apply shrink-0;
+  }
+
+  .s-cart-summary-total {
+    @apply text-black dark:text-white font-[600];
+  }
+
+  header.store-header #mainnav .s-cart-summary-count {
+    background-color: #d30000;
+    height: 18px;
+    width: 18px;
+    color:white !important;
+    @apply -top-0.5 ltr:-left-0.5 rtl:-right-0.5;
+  }
+
+  #nav-cart {
+    @apply flex items-center rtl:mr-4 ltr:ml-4 relative whitespace-nowrap;
+
+    .icon {
+      @apply rtl:ml-2 ltr:mr-2;
+    }
+
+    span {
+      @apply absolute top-1 rtl:-right-2 ltr:-left-2;
+    }
+  }
+
+  .header-search {
+    width: 35%;
+    right: 20px;
+    @media (max-width: 768px) {
+      width: 90%;
+      right: 50%;
+      transform: translateX(50%);
+    }
+    .s-search-results {
+      @apply z-10;
+    }
+  }
+
+  .s-search-inline {
+    min-width: 42px;
+  }
+  .s-search-icon svg {
+    height: 2.5rem;
+    width: 1.5rem;
+  }
+
+  .active {
+    @apply flex-1;
+  }
+  .s-search-icon-wrap:where([dir="rtl"], [dir="rtl"] *) {
+    right: 0.5rem;
+  }
+  .inner .main-menu {
+    justify-content: center;
+  }
+
+  .inner .main-menu li.root-level a {
+    transition: all .3s ease-in-out;
+    padding-bottom: 0px !important;
+    font-size: 16px;
+    font-weight: 200;
+    
+  }
+  .inner .main-menu li.root-level a span{
+      color: var(--color-header-text);
+
+  }
+  
+    .inner .main-menu li.root-level a:active {
+    opacity: 0.5;
+  }
+      .inner .main-menu li.root-level a:focus {
+    opacity: 0.5;
+  }
+  .main-nav-container.fixed-pinned .main-menu > li > a {
+    padding-top: 0;
+  }
+  .inner .main-menu li {
+    padding-inline: 0 !important;
+    border-radius: 7px !important;
+    transition:all .4s ease-in-out;
+  }
+    .inner .main-menu :not(.sub-menu) li:hover {
+      opacity:0.7;
+    }
+
+  .main-menu li:active > .sub-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  
+  // Force black color for all sub-menu items
+  .main-menu .sub-menu,
+  .main-menu .sub-menu *,
+  .main-menu .sub-menu li a,
+  .main-menu .sub-menu li a:hover,
+  .main-menu .sub-menu li a:focus,
+  .main-menu .sub-menu li a:active,
+  .main-menu .sub-menu li a span,
+  .main-menu .sub-menu li a:hover span,
+  .main-menu .sub-menu .has-children li a,
+  .main-menu .sub-menu .has-children li a:hover,
+  .main-menu .sub-menu .has-children > a,
+  .main-menu .sub-menu .has-children > a:hover,
+  .main-menu .sub-menu .has-children > a > span,
+  .main-menu .sub-menu .has-children > a:hover > span {
+    color: black !important;
+  }
+  .store-header {
+    z-index: 10;
+    overflow: visible !important;
+  }
+  .inner {
+    background: transparent;
+    width: 100%;
+    margin-inline: auto;
+    overflow: visible !important;
+  }
+  .main-nav-container .container {
+    overflow: visible !important;
+  }
+  .main-nav-container.fixed-pinned .main-menu {
+    display: none !important;
+  }
+  .main-nav-container.fixed-pinned .main-menu li {
+    display: block !important;
+  }
+
+  .menu-hidden {
+    display: none;
+    @media (max-width: 1030px) {
+      display: block;
+    }
+  }
+  .hheader .sidebar {
+    position: fixed;
+    right: -100%;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    transition: right 0.3s ease-in-out;
+    padding: 20px;
+    background-color: var(--background-color);
+    z-index: 100;
+    padding-left: 60px;
+    @apply dark:text-secondary;
+
+    @media (min-width: 768px) {
+      width: 20%;
+      right: -20%;
+    }
+    @media (min-width: 1200px) {
+      width: 20%;
+      right: -20%;
+    }
+  }
+
+  .sidebar.toggle {
+    right: 0;
+    @media (min-width: 768px) {
+      min-width: 450px;
+    }
+  }
+
+  li.no-border:hover::after {
+    width: 0 !important;
+  }
+
+  li.no-border span {
+    margin-bottom: 12px;
+  }
+
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .sidebar ul li {
+    position: relative;
+    margin: 7px 0;
+    padding-bottom: 5px;
+  }
+  .sidebar ul li::after {
+    content: "";
+    display: block;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 3px;
+    width: 0%;
+    background-color: var(--color-primary);
+    transition: width 0.3s ease;
+  }
+  .sidebar ul li:hover::after {
+    width: calc(100% - 10px);
+    border-radius: 0;
+  }
+
+  .sidebar ul li:nth-child(even) {
+    display: block;
+    width: 100%;
+  }
+  .sidebar ul li {
+    margin-right: 10px;
+  }
+  .sidebar .sub-menu ul {
+    gap: 0 5px;
+  }
+  .sidebar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    padding: 7px;
+    transition: color 0.3s;
+  }
+
+  .sidebar ul li a:hover {
+    color: var(--color-primary);
+  }
+  .sidebar .main-menu li.root-level > a {
+    padding-bottom: 1rem !important;
+  }
+
+  header .sticky {
+    width: 100%;
+    top: 0;
+    z-index: 99;
+    background-color: #ffffff;
+    height: 70px;
+  }
+
+
+  .lang_btn {
+    display: none;
+    @media (min-width: 768px) {
+      display: flex;
+    }
+  }
+  .header-btn__icon.icon:where([dir="rtl"], [dir="rtl"] *) {
+    margin-left: 0;
+  }
+  .s-cart-summary-wrapper {
+    display: flex;
+    gap: 15px;
+  }
+  .sicon-spinner {
+    transition: transform 0.3s ease;
+  }
+  .inner.sticky {
+    height: auto;
+    padding: 8px 0;
+  }
+  .s-user-menu-trigger {
+    padding: unset;
+    background: none;
+  }
+  .s-search-input {
+    border: 1px solid var(--color-primary);
+    box-shadow: 0 0px 15px 0px var(--color-primary) !important;
+    border-radius: 10px !important;
+    -webkit-border-radius: 10px !important;
+    -moz-border-radius: 10px !important;
+    -ms-border-radius: 10px !important;
+    -o-border-radius: 10px !important;
+  }
+  .s-search-input:focus {
+    box-shadow: 0 0px 15px 0px var(--color-primary) !important;
+  }
+  .sicon-spinner,
+  .sicon-moon {
+    transition: all 0.3s ease-in-out;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+  }
+
+
+  .s-cart-summary-content{
+    display: none !important;
+  }
+
+  .sticky {
+    .custom_container {
+      margin-bottom: 0;
+    }
+    .custom_header {
+      margin-bottom: 0;
+    }
+  }
+
+  .navbar-brand img.logo{
+    max-height: unset;
+    display: block;
+  }
+
+  .navbar-brand .dark_mode_logo{
+    display: none;
+  }
+  body.dark .navbar-brand img.logo{
+    display: none;
+  }
+  body.dark .navbar-brand .dark_mode_logo{
+    display: block;
+  }
+
+  .top-navbar {
+    @apply py-2 min-h-[48px] bg-transparent text-secondary;
+
+    @screen lg {
+      @apply py-1.5;
+    }
+
+    .topnav-has-bg & {
+      @apply bg-[color:var(--topnav-bg)];
+    }
+
+    .topnav-has-gradient & {
+      @apply bg-gradient-to-r from-[color:var(--topnav-gradient-from)] to-[color:var(--topnav-gradient-to)];
+    }
+
+    .topnav-has-text-color & {
+      @apply text-[color:var(--topnav-text-color)];
+    }
+
+    .s-search-input {
+      @apply bg-gray-200/50 hover:bg-gray-200/70;
+    }
+    .btn--close{
+      display: none !important;
+}
+    }
+
+    @media (max-width: 640px) {
+      .s-search-results {
+        @apply w-screen max-w-[100vw] rtl:-left-2.5 ltr:-right-2.5;
+      }
+      .btn--close{
+ display: block !important;
+}
+    }
+
+
+
+    .search-btn {
+      @apply grow sm:grow-0 justify-start md:justify-center;
+    }
+  
+
+  .topnav-link-item {
+    @apply inline-block transition duration-300 px-4 rtl:last:pl-0 ltr:last:pr-0 py-px text-sm leading-none ltr:border-r rtl:border-l border-gray-200 ltr:last:border-0 rtl:last:border-0 hover:opacity-80;
+
+    &.right-side {
+      @apply rtl:first:pr-0 ltr:first:pl-0;
+    }
+  }
+
+  .main-nav-container {
+    @apply min-h-[68px] lg:min-h-[84px];
+
+    .has-bg &,
+    .has-bg & .sub-menu {
+      @apply bg-[color:var(--mainnav-bg)];
+    }
+
+    .has-text-color & {
+      @apply text-[color:var(--mainnav-text-color)];
+    }
+  }
+
+  .menu-item {
+    @apply flex items-center px-6 py-2.5 sm:text-sm text-gray-500 transition-colors duration-300 hover:bg-gray-200/30;
+
+    &.logout {
+      @apply text-red-400;
+    }
+
+    &.is-active {
+      @apply text-primary bg-gray-200/20;
+    }
+  }
+
+  .main-nav-container {
+    &.animated {
+      .inner {
+        transition: top 0.5s, transform 0.5s, -webkit-transform 0.5s, opacity 0.4s;
+      }
+    }
+
+    &.fixed-pinned {
+      .inner {
+        display: flex;
+        min-height: 60px;
+        align-items: center;
+        position: fixed;
+        background-color: #ffffff;
+        top: 0;
+        right: 0;
+        left: 0;
+        width: 100%;
+        z-index: 29;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+        transform: translate3d(0, -100%, 0);
+
+        @media (max-width: 1024px) {
+          transform: none;
+          top: -70px;
+        }
+      }
+
+      .navbar-brand {
+        color: var(--background-color);
+        img {
+          max-height: 40px;
+        }
+
+        h4 {
+          line-height: 1;
+        }
+      }
+
+      .main-menu > li > a {
+        padding-top: 20px;
+        padding-bottom: 20px;
+      }
+    }
+
+    &.fixed-header {
+      .inner {
+        transform: translate3d(0, 0, 0);
+
+        @media (max-width: 1024px) {
+          transform: none;
+          top: 0;
+        }
+      }
+    }
+  }
+
+  .navbar-brand {
+    @apply items-center flex my-2 lg:my-0;
+
+    img {
+      @apply w-auto max-h-12 max-w-[100px] xs:max-w-[170px];
+    }
+  }
+
+  .header-btn {
+    @apply border-none outline-none transition-opacity hover:opacity-80;
+
+    &__icon {
+      @apply text-xl w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center text-gray-700;
+      &.icon {
+        @apply mr-[9px] rtl:ml-[9px] rtl:mr-[unset];
+      }
+    }
+  }
+
+  /* تحريك النص */
+  .marquee {
+    overflow: hidden;
+    position: relative;
+    white-space: nowrap;
+  }
+
+  .marquee__inner {
+    display: inline-flex;
+    animation: marquee 20s linear infinite;
+  }
+
+  .marquee__inner span {
+    display: inline-block;
+    margin-right: 40px;
+    white-space: nowrap;
+  }
+
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+salla-slider[type]:not(.hydrated) > div:where([dir="rtl"], [dir="rtl"] *), salla-slider[type]:not(.hydrated) .swiper > div > div:where([dir="rtl"], [dir="rtl"] *), .carousel-slider .swiper:where([dir="rtl"], [dir="rtl"] *){
+  padding:0px;
+}
+
+  @media (min-width: 1024px) {
+    .grey-header-layout .grey-main-menu--desktop {
+      gap: 14px !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      row-gap: 2px !important;
+    }
+
+    .grey-header-layout .grey-main-menu--desktop > .grey-main-menu__item > .grey-main-menu__link {
+      min-height: 36px !important;
+      padding: 0 4px !important;
+      background: transparent !important;
+    }
+
+    .grey-header-layout .grey-main-menu--desktop .grey-main-menu__item:hover > .grey-main-menu__dropdown {
+      padding: 8px !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+      transform: translateY(0) !important;
+    }
+
+    .grey-header-layout .grey-main-menu--desktop .grey-main-menu__dropdown {
+      padding: 8px !important;
+      border-radius: 0 !important;
+      background: #fff !important;
+    }
+
+    .grey-header-layout .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__link,
+    .grey-header-layout .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__link span {
+      padding: 8px 10px !important;
+      color: #111 !important;
+    }
+    .grey-header-layout .grey-main-menu--desktop .grey-main-menu__dropdown .grey-main-menu__link span {
+      padding: 0 !important;
+    }
+  }
+ 
+
+    
+</style>
+
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">
+/* Language/currency button used inside the side drawer footer (.localization-in) */
+salla.onReady().then(function () {
+  window.initButton = function () {
+    var currencySymbol = 'ر.س';
+    var languageName = 'العربية';
+    return ''
+      + '<button type="button" id="localization-btn" aria-label="'+ 'common.elements.language' +'" onclick="salla.event.dispatch(\'localization::open\')" '
+      +   'class="gr-drawer-loc flex items-center gap-2 w-full py-4 px-0">'
+      +   '<i class="sicon-world text-lg"></i>'
+      +   '<span>' + languageName + '</span>'
+      +   '<span class="opacity-60">-</span>'
+      +   '<span>' + currencySymbol + '</span>'
+      + '</button>';
+  };
+});
+</script>
+    <salla-hook name="product.single:start"></salla-hook>    <div class="container bg-storeBG has-pattern under_header">
+                        <div class="s-blocks-wrapper s-before-product-info empty:hidden"></div>
+        <div class="flex flex-col items-start md:flex-row" id="product-768877875">
+                        <style>
+                /* the active-thumb selection ring is an OUTSET box-shadow; in LTR the
+                   gallery's overflow:hidden ate it on the side. Give the thumbs a little
+                   inline-start room in LTR so the ring isn't clipped. */
+                [dir="ltr"] .s-slider-vertical .s-slider-thumbs-container .swiper-slide { margin-left: 10px; }
+                /* reviews/comments block under the product: transparent background */
+                .s-comments.s-comments-product { background: transparent !important; }
+            </style>
+            <div class="sidebar md:sticky top-24 w-full md:!w-2/4 rtl:ml-8 ltr:mr-8 pb-8 md:pb-16 overflow-hidden shrink-0">
+                                
+                <salla-slider
+                        id="details-slider-768877875"
+                        class="details-slider rounded-md image-slider details-slider  image-slider s-slider-wrapper thumbs-slider s-slider-has-notitle s-slider-v-centered s-slider-vertical hydrated"
+                        type="thumbs"
+                        vertical-thumbs="true" 
+                        loop="false"
+                        auto-height
+                        listen-to-thumbnails-option
+                        show-controls="false"
+                        show-thumbs-controls="false">
+                                        <salla-social-share class="inline-flex mb-5" aria-label="social share"></salla-social-share>
+                    <salla-button class="btn--wishlist animated sws" data-id="768877875" onclick="if (!window.__cfRLUnblockHandlers) return false; salla.wishlist.toggle('768877875')" shape="icon" fill="outline" color="light" data-cf-modified-e8ae858af2dca18ad58c0e26-="">
+                        <i class="sicon-heart"></i>
+                    </salla-button>
+
+                                        
+                    <div slot="items">
+                                                                                    <a data-fslightbox="product_768877875"
+                                   data-img-id="306527971"
+                                   data-slid-index="0"                                   data-caption="سجى"
+                                   data-infinite="false"
+                                   data-type="image"
+                                   href="https://cdn.salla.sa/gREGa/57daddbd-c5e4-4613-bd5f-79ff8ac89521-666.50390625x1000-ZKsRaDpMmvEng17ske4YCfEqpAcJQd478keRLzQE.jpg"
+                                   aria-label="سجى"
+                                   class="swiper-slide magnify-wrapper homeslider__slide ">
+                                                                            <img id="306527971" fetchpriority="high" loading="eager" src="https://cdn.salla.sa/gREGa/57daddbd-c5e4-4613-bd5f-79ff8ac89521-666.50390625x1000-ZKsRaDpMmvEng17ske4YCfEqpAcJQd478keRLzQE.jpg"
+                                             alt="سجى"
+                                             class="h-full object-contain w-full ">
+                                                                    </a>
+                                                                                                                <a data-fslightbox="product_768877875"
+                                   data-img-id="306527801"
+                                   data-slid-index="1"                                   data-caption="سجى"
+                                   data-infinite="false"
+                                   data-type="image"
+                                   href="https://cdn.salla.sa/gREGa/9e382ebf-2891-47a9-b22c-39229dca1dba-562.5x1000-h5DRJONUVSBg8mMhq7pi6YzeUGAo5lJabu6tEQuN.jpg"
+                                   aria-label="سجى"
+                                   class="swiper-slide magnify-wrapper homeslider__slide ">
+                                                                            <img id="306527801" src="https://cdn.salla.network/images/s-empty.png?v=2.0.5" data-src="https://cdn.salla.sa/gREGa/9e382ebf-2891-47a9-b22c-39229dca1dba-562.5x1000-h5DRJONUVSBg8mMhq7pi6YzeUGAo5lJabu6tEQuN.jpg"
+                                             alt="سجى"
+                                             class="lazy h-full object-contain w-full ">
+                                                                    </a>
+                                                                                                                <a data-fslightbox="product_768877875"
+                                   data-img-id="306527802"
+                                   data-slid-index="2"                                   data-caption="سجى"
+                                   data-infinite="false"
+                                   data-type="image"
+                                   href="https://cdn.salla.sa/gREGa/720af892-fdb3-4d51-8f55-7ee15bc3dcce-562.255859375x1000-LP0LKvvOmmqZa44Fmi3tPgnetjx1OPQxjk487QQo.jpg"
+                                   aria-label="سجى"
+                                   class="swiper-slide magnify-wrapper homeslider__slide ">
+                                                                            <img id="306527802" src="https://cdn.salla.network/images/s-empty.png?v=2.0.5" data-src="https://cdn.salla.sa/gREGa/720af892-fdb3-4d51-8f55-7ee15bc3dcce-562.255859375x1000-LP0LKvvOmmqZa44Fmi3tPgnetjx1OPQxjk487QQo.jpg"
+                                             alt="سجى"
+                                             class="lazy h-full object-contain w-full ">
+                                                                    </a>
+                                                                                                                <a data-fslightbox="product_768877875"
+                                   data-img-id="306527970"
+                                   data-slid-index="3"                                   data-caption="سجى"
+                                   data-infinite="false"
+                                   data-type="image"
+                                   href="https://cdn.salla.sa/gREGa/5fbe715a-236a-4b9a-854e-d8f5b544d711-666.50390625x1000-WVGNjH4A2XBgH3DdZg2b2YEEUaqCbrSvKCTpsaAL.jpg"
+                                   aria-label="سجى"
+                                   class="swiper-slide magnify-wrapper homeslider__slide ">
+                                                                            <img id="306527970" src="https://cdn.salla.network/images/s-empty.png?v=2.0.5" data-src="https://cdn.salla.sa/gREGa/5fbe715a-236a-4b9a-854e-d8f5b544d711-666.50390625x1000-WVGNjH4A2XBgH3DdZg2b2YEEUaqCbrSvKCTpsaAL.jpg"
+                                             alt="سجى"
+                                             class="lazy h-full object-contain w-full ">
+                                                                    </a>
+                                                                        </div>
+
+                                            <div slot="thumbs">
+                                                            <div class="swiper-slide details-thumb  " data-caption="سجى">
+                                    <img src="https://cdn.salla.sa/gREGa/57daddbd-c5e4-4613-bd5f-79ff8ac89521-666.50390625x1000-ZKsRaDpMmvEng17ske4YCfEqpAcJQd478keRLzQE.jpg"
+                                         loading="eager"
+                                         class="thumb-img object-cover w-full h-full rounded-md overflow-hidden bg-gray-100"
+                                         title="سجى"
+                                         alt="سجى"/>
+                                </div>
+                                                            <div class="swiper-slide details-thumb  " data-caption="سجى">
+                                    <img src="https://cdn.salla.sa/gREGa/9e382ebf-2891-47a9-b22c-39229dca1dba-562.5x1000-h5DRJONUVSBg8mMhq7pi6YzeUGAo5lJabu6tEQuN.jpg"
+                                         loading="lazy"
+                                         class="thumb-img object-cover w-full h-full rounded-md overflow-hidden bg-gray-100"
+                                         title="سجى"
+                                         alt="سجى"/>
+                                </div>
+                                                            <div class="swiper-slide details-thumb  " data-caption="سجى">
+                                    <img src="https://cdn.salla.sa/gREGa/720af892-fdb3-4d51-8f55-7ee15bc3dcce-562.255859375x1000-LP0LKvvOmmqZa44Fmi3tPgnetjx1OPQxjk487QQo.jpg"
+                                         loading="lazy"
+                                         class="thumb-img object-cover w-full h-full rounded-md overflow-hidden bg-gray-100"
+                                         title="سجى"
+                                         alt="سجى"/>
+                                </div>
+                                                            <div class="swiper-slide details-thumb  " data-caption="سجى">
+                                    <img src="https://cdn.salla.sa/gREGa/5fbe715a-236a-4b9a-854e-d8f5b544d711-666.50390625x1000-WVGNjH4A2XBgH3DdZg2b2YEEUaqCbrSvKCTpsaAL.jpg"
+                                         loading="lazy"
+                                         class="thumb-img object-cover w-full h-full rounded-md overflow-hidden bg-gray-100"
+                                         title="سجى"
+                                         alt="سجى"/>
+                                </div>
+                                                    </div>
+                                    </salla-slider>
+                            </div>
+
+            <div class="main-content md:sticky md:overflow-hidden top-24 w-full md:w-2/4 md:pb-16">
+
+                <salla-hook name="product:single.description.start"></salla-hook>
+                
+                <h1 class="text-xl md:text-2xl leading-10 font-bold text-store-text-primary">سجى</h1>
+
+                
+                                                
+                
+
+
+
+                
+                
+                                                                <salla-hook name="product:single.description"></salla-hook>
+                                <salla-installment price="429"></salla-installment>
+                                <div class="product__description product-single-top-description p-2 px-5 sm:p-1 leading-7 mb-5">
+                                                                <article class="article--main pb-1">
+                            
+                        </article>
+                                    </div>
+
+                
+                <form class="form product-form" id="product-form" enctype="multipart/form-data" method="post" onsubmit="if (!window.__cfRLUnblockHandlers) return false; return salla.form.onSubmit('cart.addItem', event)" data-cf-modified-e8ae858af2dca18ad58c0e26-="">
+                    <input type="hidden" name="id" value="768877875">
+
+
+                    <salla-hook name="product:single.form.start"></salla-hook>
+                        <salla-product-options options="[{&quot;id&quot;:1695668436,&quot;name&quot;:&quot;المقاس&quot;,&quot;required&quot;:true,&quot;type&quot;:&quot;single-option&quot;,&quot;placeholder&quot;:&quot;اختر&quot;,&quot;not_same_day_order&quot;:false,&quot;availability_range&quot;:0,&quot;from_date_time&quot;:null,&quot;to_date_time&quot;:null,&quot;visibility_condition&quot;:null,&quot;details&quot;:[{&quot;id&quot;:490861763,&quot;name&quot;:&quot;50&quot;,&quot;code&quot;:&quot;&quot;,&quot;additional_price&quot;:0,&quot;option_id&quot;:1695668436,&quot;option_value&quot;:&quot;&quot;,&quot;is_selected&quot;:false,&quot;is_default&quot;:0,&quot;image&quot;:null,&quot;color&quot;:null,&quot;is_out&quot;:false,&quot;skus_availability&quot;:{&quot;1103139510&quot;:true}},{&quot;id&quot;:1865290700,&quot;name&quot;:&quot;52&quot;,&quot;code&quot;:&quot;&quot;,&quot;additional_price&quot;:0,&quot;option_id&quot;:1695668436,&quot;option_value&quot;:&quot;&quot;,&quot;is_selected&quot;:false,&quot;is_default&quot;:0,&quot;image&quot;:null,&quot;color&quot;:null,&quot;is_out&quot;:false,&quot;skus_availability&quot;:{&quot;1822863799&quot;:true}},{&quot;id&quot;:957035213,&quot;name&quot;:&quot;54&quot;,&quot;code&quot;:&quot;&quot;,&quot;additional_price&quot;:0,&quot;option_id&quot;:1695668436,&quot;option_value&quot;:&quot;&quot;,&quot;is_selected&quot;:false,&quot;is_default&quot;:0,&quot;image&quot;:null,&quot;color&quot;:null,&quot;is_out&quot;:false,&quot;skus_availability&quot;:{&quot;395104440&quot;:true}},{&quot;id&quot;:181424590,&quot;name&quot;:&quot;56&quot;,&quot;code&quot;:&quot;&quot;,&quot;additional_price&quot;:0,&quot;option_id&quot;:1695668436,&quot;option_value&quot;:&quot;&quot;,&quot;is_selected&quot;:false,&quot;is_default&quot;:0,&quot;image&quot;:null,&quot;color&quot;:null,&quot;is_out&quot;:false,&quot;skus_availability&quot;:{&quot;1799485361&quot;:true}},{&quot;id&quot;:1690136783,&quot;name&quot;:&quot;58&quot;,&quot;code&quot;:&quot;&quot;,&quot;additional_price&quot;:0,&quot;option_id&quot;:1695668436,&quot;option_value&quot;:&quot;&quot;,&quot;is_selected&quot;:false,&quot;is_default&quot;:0,&quot;image&quot;:null,&quot;color&quot;:null,&quot;is_out&quot;:false,&quot;skus_availability&quot;:{&quot;371726002&quot;:true}},{&quot;id&quot;:916168648,&quot;name&quot;:&quot;60&quot;,&quot;code&quot;:&quot;&quot;,&quot;additional_price&quot;:0,&quot;option_id&quot;:1695668436,&quot;option_value&quot;:&quot;&quot;,&quot;is_selected&quot;:false,&quot;is_default&quot;:0,&quot;image&quot;:null,&quot;color&quot;:null,&quot;is_out&quot;:false,&quot;skus_availability&quot;:{&quot;1091450291&quot;:true}}],&quot;condition_attributes&quot;:&quot;&quot;,&quot;value&quot;:null,&quot;donation&quot;:null,&quot;is_advance&quot;:true,&quot;format&quot;:null}]" product-id="768877875"></salla-product-options>
+
+
+
+
+
+                    <salla-hook name="product:single.form.end"></salla-hook>
+                    <section class="flex bg-white p-5 sm:pb-0 rounded-md rounded-b-none">
+                        <div class="center-between w-full">
+                            <label class="form-label">
+                                <b class="block">
+                                    السعر
+                                </b>
+                            </label>
+
+                            <div class="flex whitespace-nowrap gap-4 items-center">
+                              <div class="hidden price_is_on_sale space-x-2 rtl:space-x-reverse whitespace-nowrap">
+                                <h2 class="total-price text-red-400 font-bold text-xl inline-block">0 <i class=sicon-sar></i></h2>
+                                <span class="before-price text-gray-500 line-through ">429 <i class=sicon-sar></i></span>
+                              </div>
+                              <div class="starting-or-normal-price gap-4 flex">
+                                 
+                                <h2 class="total-price font-bold text-xl inline-block"> 429 <i class=sicon-sar></i></h2>
+                              </div>
+                            </div>
+
+                            <div class="out-of-stock min-h-7 leading-7 hidden text-base text-red-600 !opacity-50 font-bold">نفدت الكمية</div>
+                        </div>
+                    </section>
+                    <section class="sticky-product-bar bg-white p-5 rounded-md rounded-b-none sticky-product-bar bg-storeBG md ">
+                                                                            <div class="sticky-product-bar__quantity center-between mb-5 ">
+                                <label class="form-label font-bold">
+                                    الكمية
+                                </label>
+                                <salla-quantity-input max="500" value="1" name="quantity" aria-label="Quantity"
+                                  class="border-gray-200 flex justify-end s-quantity-input hydrated"></salla-quantity-input>
+                            </div>
+                                                                        <salla-add-product-button
+                                quick-buy
+                                 support-sticky-bar
+                                required-shipping
+                                amount="429"
+                                class="mt-5 w-full sticky-product-bar__btn s-add-product-button-with-quick-buy s-add-product-button-with-sticky-bar hydrated"
+                                product-status="sale"
+                                product-type="product"
+                                product-id="768877875"
+                                loader-position="end"
+                                type="submit"
+                                width="wide"
+                                                                                                    
+                                    channels="sms"
+                                    subscribed-options="null"
+                                    notify-options-availability
+                                >
+                            أضف إلى السلة
+                        </salla-add-product-button>
+                    </section>
+                                    </form>
+
+                <section component-id="" class="s-block s-block--bundle-out-of-stock-alternative"><salla-custom-component component-name="out-of-stock-alternative" bundle-id="642379674" config="{&quot;block-categories-global-info&quot;:&quot;&lt;div style=&#039;background:#eff8ff;border:1px solid #bfdbfe;border-radius:8px;padding:10px 14px;color:#1d4ed8;font-size:13px;display:flex;gap:8px;align-items:center;margin-bottom:20px&#039;&gt;&lt;i class=\&quot;hgi-stroke hgi-information-circle\&quot; style=\&quot;flex-shrink:0\&quot;&gt;&lt;\/i&gt;&lt;span&gt;\u064a\u0639\u0631\u0636 \u0644\u0644\u0639\u0645\u064a\u0644 \u0645\u0646\u062a\u062c\u0627\u062a \u0628\u062f\u064a\u0644\u0647 \u062d\u0627\u0644 \u0646\u0641\u0627\u0630 \u0643\u0645\u064a\u0647 \u0627\u0644\u0645\u0646\u062a\u062c.&lt;\/span&gt;&lt;\/div&gt;&quot;,&quot;ar&quot;:{&quot;title&quot;:&quot;\u0648\u0641\u064e\u0651\u0631\u0646\u0627 \u0644\u0643 \u0627\u0644\u0628\u062f\u064a\u0644&quot;},&quot;en&quot;:{&quot;title&quot;:&quot;We Found an Alternative for You&quot;},&quot;render_in&quot;:&quot;all&quot;,&quot;title&quot;:&quot;\u0648\u0641\u064e\u0651\u0631\u0646\u0627 \u0644\u0643 \u0627\u0644\u0628\u062f\u064a\u0644&quot;}"></salla-custom-component></section><salla-hook name="product:single.description.end"></salla-hook>                <salla-quick-order class="mt-5 md:-mb-2 block"></salla-quick-order>
+            </div>
+        </div>
+        <salla-offer></salla-offer>
+    </div>
+
+    <div class="s-blocks-wrapper s-before-reviews empty:hidden"></div>
+        <salla-comments item-id="768877875" type="product"></salla-comments>
+
+    <div class="s-blocks-wrapper s-before-related empty:hidden"><section component-id="" class="s-block s-block--bundle-similar-products"><salla-custom-component component-name="similar-products" bundle-id="642379674" config="{&quot;block-categories-global-info&quot;:&quot;&lt;div style=&#039;background:#eff8ff;border:1px solid #bfdbfe;border-radius:8px;padding:10px 14px;color:#1d4ed8;font-size:13px;display:flex;gap:8px;align-items:center;margin-bottom:20px&#039;&gt;&lt;i class=\&quot;hgi-stroke hgi-information-circle\&quot; style=\&quot;flex-shrink:0\&quot;&gt;&lt;\/i&gt;&lt;span&gt;\u064a\u0642\u062a\u0631\u062d \u0645\u0634\u0645\u0631 \u062a\u0644\u0642\u0627\u0626\u064a\u064b\u0627 \u0645\u0646\u062a\u062c\u0627\u062a \u0645\u0634\u0627\u0628\u0647\u0629 \u0644\u0644\u0645\u0646\u062a\u062c \u0627\u0644\u0630\u064a \u064a\u062a\u0635\u0641\u062d\u0647 \u0627\u0644\u0639\u0645\u064a\u0644.&lt;\/span&gt;&lt;\/div&gt;&quot;,&quot;ar&quot;:{&quot;title&quot;:&quot;\u0645\u0646\u062a\u062c\u0627\u062a \u0645\u0634\u0627\u0628\u0647\u0629&quot;},&quot;en&quot;:{&quot;title&quot;:&quot;Similar Products&quot;},&quot;limit&quot;:&quot;12&quot;,&quot;render_in&quot;:&quot;all&quot;,&quot;title&quot;:&quot;\u0645\u0646\u062a\u062c\u0627\u062a \u0645\u0634\u0627\u0628\u0647\u0629&quot;}"></salla-custom-component></section><section component-id="" class="s-block s-block--bundle-customers-also-bought"><salla-custom-component component-name="customers-also-bought" bundle-id="642379674" config="{&quot;block-categories-global-info&quot;:&quot;&lt;div style=&#039;background:#eff8ff;border:1px solid #bfdbfe;border-radius:8px;padding:10px 14px;color:#1d4ed8;font-size:13px;display:flex;gap:8px;align-items:center;margin-bottom:20px&#039;&gt;&lt;i class=\&quot;hgi-stroke hgi-information-circle\&quot; style=\&quot;flex-shrink:0\&quot;&gt;&lt;\/i&gt;&lt;span&gt;\u062a\u0642\u062a\u0631\u062d \u0645\u0646\u062a\u062c\u0627\u062a \u064a\u0641\u0636\u0644 \u0627\u0644\u0639\u0645\u0644\u0627\u0621 \u0634\u0631\u0627\u0624\u0647\u0627 \u0645\u0639 \u0627\u0644\u0645\u0646\u062a\u062c \u0627\u0644\u0645\u0639\u0631\u0648\u0636.&lt;\/span&gt;&lt;\/div&gt;&quot;,&quot;ar&quot;:{&quot;title&quot;:&quot;\u0627\u0644\u0639\u0645\u0644\u0627\u0621 \u0627\u0634\u062a\u0631\u0648\u0627 \u0623\u064a\u0636\u064b\u0627&quot;},&quot;en&quot;:{&quot;title&quot;:&quot;Customers Also Bought&quot;},&quot;limit&quot;:&quot;12&quot;,&quot;render_in&quot;:&quot;all&quot;,&quot;title&quot;:&quot;\u0627\u0644\u0639\u0645\u0644\u0627\u0621 \u0627\u0634\u062a\u0631\u0648\u0627 \u0623\u064a\u0636\u064b\u0627&quot;}"></salla-custom-component></section><section component-id="" class="s-block s-block--bundle-customers-also-viewed"><salla-custom-component component-name="customers-also-viewed" bundle-id="642379674" config="{&quot;block-categories-global-info&quot;:&quot;&lt;div style=&#039;background:#eff8ff;border:1px solid #bfdbfe;border-radius:8px;padding:10px 14px;color:#1d4ed8;font-size:13px;display:flex;gap:8px;align-items:center;margin-bottom:20px&#039;&gt;&lt;i class=\&quot;hgi-stroke hgi-information-circle\&quot; style=\&quot;flex-shrink:0\&quot;&gt;&lt;\/i&gt;&lt;span&gt;\u064a\u0642\u062a\u0631\u062d \u0645\u0634\u0645\u0631 \u0645\u0646\u062a\u062c\u0627\u062a \u0634\u0627\u0647\u062f\u0647\u0627 \u0639\u0645\u0644\u0627\u0621 \u062a\u0635\u0641\u062d\u0648\u0627 \u0627\u0644\u0645\u0646\u062a\u062c \u0646\u0641\u0633\u0647.&lt;\/span&gt;&lt;\/div&gt;&quot;,&quot;ar&quot;:{&quot;title&quot;:&quot;\u0627\u0644\u0639\u0645\u0644\u0627\u0621 \u0634\u0627\u0647\u062f\u0648 \u0623\u064a\u0636\u0627&quot;},&quot;en&quot;:{&quot;title&quot;:&quot;Customers Also Viewed&quot;},&quot;limit&quot;:&quot;12&quot;,&quot;render_in&quot;:&quot;all&quot;,&quot;title&quot;:&quot;\u0627\u0644\u0639\u0645\u0644\u0627\u0621 \u0634\u0627\u0647\u062f\u0648 \u0623\u064a\u0636\u0627&quot;}"></salla-custom-component></section></div>
+        <div class="container">
+        <salla-products-slider source="related" source-value="768877875" block-title="منتجات قد تعجبك" display-all-url></salla-products-slider>
+    </div>
+    <div class="s-blocks-wrapper s-after-related empty:hidden"></div>
+<salla-hook name="product.single:end"></salla-hook>    
+<footer class="store-footer " style="background-color:#3d3d3d; --f-text:#ffffff; --f-link:#FFFFFFCC; --f-title:#FFFFFF; --n-in-bg:#FFFFFF1A; --n-in-tx:#FFFFFFCC; --n-bt-bg:#FFFFFF; --n-bt-tx:#000000; --n-radius:9999px;">
+
+				<div class="newsllater-container w-full" data-sal="slide-up" data-sal-duration="1000" data-sal-delay="100" data-sal-easing="ease-out">
+			<div class="container py-5 md:py-6 border-b" style="border-color:#FFFFFF1F;">
+				<form action="" id="newsletterForm" method="post" target="hidden_iframe"
+					class="newsllater-form flex flex-col lg:flex-row items-center lg:justify-between gap-5">
+
+					<div class="subscribe text-center lg:gr-text-start max-w-lg">
+						<h2 class="text-[1.05rem] md:text-[1.2rem] font-bold" style="color:var(--f-title);">اشترك في النشرة البريدية ليصلك كل جديد !</h2>
+					</div>
+
+					<div class="input-mes w-full lg:w-auto relative">
+						<div class="news-field flex items-center w-full sm:w-[420px]">
+							<input type="email" name="Email" required class="newslaterIn flex-1 min-w-0 px-5 py-3 gr-text-start outline-none"
+								placeholder="ادخل البريد إلكتروني">
+							<button type="submit" class="sub-btn shrink-0 px-5 py-3">
+								اشترك الان
+							</button>
+						</div>
+						<div class="absolute -bottom-6" style="inset-inline-end:0.5rem;">
+							<span id="emailError" class="error text-sm" style="display:none;">يرجى إدخال بيانات صحيحة</span>
+							<p id="confirmationMessage" class="text-sm" style="display:none;">تم إرسال البيانات بنجاح</p>
+						</div>
+					</div>
+				</form>
+				<iframe name="hidden_iframe" class="iframe-news !hidden"></iframe>
+			</div>
+		</div>
+	
+		<div aria-label="footer" class="store-footer__inner" style="background-color:#3d3d3d;">
+		<div class="container grid grid-cols-1 lg:grid-cols-6 gap-y-0 lg:gap-8">
+
+						<div class="footer-brand lg:col-span-2 rtl:lg:pl-16 ltr:lg:pr-16 mb-6 lg:mb-0">
+									<a href="https://salla.sa/am.line.abaya/" class="navbar-brand inline-flex items-center mb-4">
+						<img fetchpriority="high" loading="eager"
+							src="https://cdn.files.salla.network/homepage/74991224/2b98a6e6-e686-4170-b300-9b2050e088d8_464x408.webp"
+							alt="Am.line.abaya" class="footer-logo-img w-auto object-contain">
+					</a>
+													<div class="store-description max-w-sm mb-6"><p>متجر متخصص في بيع العبايات لايوجد استبدال او استرجاع الا في حال وجود عيب مصنعي ،، مدة تنفيذ الطلب ٧ الى ١٥ يوم</p></div>
+				
+				
+								<div class="footer-trust-vat flex gap-4 flex-wrap items-center mt-6">
+					<salla-trust-badges dark></salla-trust-badges>
+									</div>
+			</div>
+
+						<div class="footer-col">
+				<h3 class="footer-col-title font-medium text-base mb-4">روابط مهمة</h3>
+				<salla-menu class="font-light text-[14px] leading-[28px]" source="footer"></salla-menu>
+			</div>
+
+						<div class="footer-col">
+				<salla-contacts></salla-contacts>
+							</div>
+
+						<div class="footer-col lg:col-span-2 rtl:lg:pr-16 ltr:lg:pl-16">
+				<salla-apps-icons></salla-apps-icons>
+			</div>
+
+		</div>
+	</div>
+
+				<div class="footer-lace">
+			<div class="container flex flex-col md:flex-row items-center justify-between gap-3 py-4 text-center">
+				<span class="text-sm copyright-text"><p class="text-gray-400 mb-2.5 md:mb-0">جميع الحقوق محفوظة | 2026
+    <a href="https://salla.sa/am.line.abaya" class="hover:text-primary" target="_blank" rel="noreferrer" class="underline">Am.line.abaya</a>
+</p>
+</span>
+				<salla-payments></salla-payments>			</div>
+		</div>
+	</footer>
+
+<style>
+	.store-footer,
+	.store-footer p, .store-footer h1, .store-footer h2, .store-footer h4, .store-footer h5, .store-footer h6,
+	.store-footer span, .store-footer b, .store-footer label,
+	.store-footer .text-sm, .store-footer .copyright-text {
+		color: var(--f-text);
+	}
+	.store-footer h3, .store-footer .footer-col-title,
+	.store-footer .s-contacts-title, .store-footer salla-apps-icons h3 {
+		color: var(--f-title);
+		font-weight: 700;
+		letter-spacing: .2px;
+		position: relative;
+		display: inline-block;
+		padding-bottom: 10px;
+		margin-bottom: 18px;
+	}
+		.store-footer a { color: var(--f-link); transition: color .2s ease; }
+	.store-footer a:hover { color: var(--f-title); }
+	/* menu/link columns: the global footer hover:opacity dims the text on top of our color
+	   change, which reads as the colour "flickering twice" — keep links fully opaque so only
+	   the single clean colour transition happens */
+	.store-footer salla-menu a,
+	.store-footer .footer-col salla-menu a { opacity: 1 !important; transition: color .2s ease !important; }
+	.store-footer salla-menu a:hover { opacity: 1 !important; color: var(--f-title) !important; }
+
+	/* footer logo size (mobile/desktop) — overrides the global .navbar-brand img cap */
+	.store-footer .footer-logo-img {
+		height: 70px !important;
+		max-height: none !important; max-width: none !important; width: auto !important;
+	}
+	@media (min-width: 768px){
+		.store-footer .footer-logo-img { height: 80px !important; }
+	}
+
+	/* newsletter pill — single outlined field with the submit inside */
+	.store-footer .news-field {
+		background: var(--n-in-bg);
+		border: 1px solid #FFFFFF24; border-radius: var(--n-radius);
+		overflow: hidden;
+	}
+	.store-footer .newslaterIn {
+		background: transparent; color: var(--n-in-tx);
+		border: 0; font-size: 16px; line-height: 1.6;
+	}
+	.store-footer .newslaterIn::placeholder { color: var(--n-in-tx); opacity: .6; }
+	/* submit is text-only (no background); dims slightly on hover */
+	.store-footer .sub-btn {
+		background: transparent; color: var(--n-bt-bg);
+		border: 0; cursor: pointer; white-space: nowrap; font-weight: 700;
+		font-size: 16px; line-height: 1.6; transition: opacity .2s ease;
+	}
+	.store-footer .sub-btn:hover { opacity: .55; }
+	.store-footer .error { color: #ff4545 !important; }
+	.store-footer #confirmationMessage { color: #22c55e !important; }
+
+	/* salla web-component typography */
+	h3.s-contacts-title,
+	.store-footer .footer-col-title,
+	salla-apps-icons h3 { font-size: 16px; line-height: 28px; }
+	salla-menu.hydrated,
+	.s-contacts-list.s-contacts-list-vertical { font-weight: 300; font-size: 14px; line-height: 1.4; }
+	.store-footer .store-description, .store-footer .store-description * { font-weight: 300; font-size: 14px; line-height: 28px; }
+
+	/* ----- modern contacts ----- */
+	/* Each contact hugs its OWN content on a single line, and the hover pill covers
+	   exactly that content. Uses !important because the compiled theme SCSS otherwise
+	   stretches the item and lets the text wrap/overflow. */
+	.store-footer salla-contacts { display: block; width: 100%; }
+	.store-footer .s-contacts-list-vertical { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; width: 100%; }
+	.store-footer .s-contacts-list-vertical .s-contacts-item,
+	.store-footer .s-contacts-list-vertical li,
+	.store-footer .s-contacts-list-vertical > a {
+		display: inline-flex !important;
+		align-items: center; gap: 12px; justify-content: flex-start !important;
+		width: auto !important; max-width: 100%;
+		white-space: nowrap !important;
+		padding: 7px 10px; border-radius: 12px; margin: 0;
+		transition: background .25s ease;
+	}
+	/* stop children from growing/shrinking (kills the flex:1 that stretches + wraps the text) */
+	.store-footer .s-contacts-list-vertical .s-contacts-item > *,
+	.store-footer .s-contacts-list-vertical li > a > *,
+	.store-footer .s-contacts-list-vertical > a > * { flex: 0 0 auto !important; min-width: auto !important; white-space: nowrap !important; }
+	.store-footer .s-contacts-list .s-contacts-item:hover,
+	.store-footer .s-contacts-list li:hover,
+	.store-footer .s-contacts-list > a:hover { background: rgba(255,255,255,.05); }
+	.store-footer .s-contacts-icon {
+		width: 38px; height: 38px; border-radius: 9999px; flex-shrink: 0;
+		display: inline-flex; align-items: center; justify-content: center;
+		background: rgba(255,255,255,.06);
+		border: 1px solid rgba(255,255,255,.14) !important;
+		font-size: 16px; transition: background .25s ease, color .25s ease;
+	}
+	.store-footer .s-contacts-list .s-contacts-item:hover .s-contacts-icon,
+	.store-footer .s-contacts-list li:hover .s-contacts-icon,
+	.store-footer .s-contacts-list > a:hover .s-contacts-icon { background: #fff; color: #000; }
+
+	/* ----- modern social ----- */
+	.store-footer .s-social-list { display: flex; flex-wrap: wrap; gap: 10px; }
+	.store-footer .s-social-link a {
+		width: 42px; height: 42px; border-radius: 9999px;
+		display: inline-flex; align-items: center; justify-content: center;
+		border: 1px solid rgba(255,255,255,.20) !important;
+		opacity: 1 !important; /* kill global hover:opacity-75 that grays the white fill */
+		transition: background .25s ease, transform .25s ease, color .25s ease;
+	}
+	.store-footer .s-social-link a:hover { background: #fff; transform: translateY(-2px); }
+	.store-footer .s-social-link a:hover svg { color: #000; }
+	.store-footer .s-social-link a svg { height: 1.2rem !important; width: 1.2rem !important; transition: color .25s ease; }
+
+	/* keep contact/social links fully opaque (override global footer hover:opacity-75) */
+	.store-footer .s-contacts-list .s-contacts-item,
+	.store-footer .s-contacts-list li,
+	.store-footer .s-contacts-list > a { opacity: 1 !important; }
+
+	/* footer background (override scss bg-dark on the inner) */
+	.store-footer__inner { background-color: #3d3d3d !important; }
+
+	/* bottom bar */
+	.footer-lace { background: #3d3d3d; }
+	.footer-lace * { color: #FFFFFF !important; }
+
+	/* social icons follow the (right-aligned) content instead of being centered */
+	.store-footer .s-social-list { justify-content: flex-start; }
+
+	/* mobile accordion (injected header hidden on desktop) */
+	.facc-head { display: none; }
+	@media (max-width: 1023px) {
+		.store-footer .footer-col.facc { border-top: 1px solid rgba(255,255,255,.08); }
+		.store-footer .facc-head {
+			display: flex; align-items: center; justify-content: space-between;
+			width: 100%; background: none; border: none; cursor: pointer;
+			padding: 18px 2px; color: var(--f-title); font-weight: 700; font-size: 16px;
+			text-align: start;
+		}
+		.store-footer .facc-head .facc-chev { transition: transform .3s ease; flex-shrink: 0; }
+		.store-footer .footer-col.facc.open .facc-head .facc-chev { transform: rotate(180deg); }
+		/* single wrapper collapses → all closed columns are exactly header-height */
+		.store-footer .facc-body {
+			max-height: 0; overflow: hidden; opacity: 0;
+			transition: max-height .35s ease, opacity .3s ease;
+		}
+		.store-footer .footer-col.facc.open .facc-body { max-height: 1000px; opacity: 1; padding-bottom: 16px; }
+		/* hide the original column title on mobile — the injected header replaces it */
+		.store-footer .footer-col.facc .footer-col-title,
+		.store-footer .footer-col.facc .s-contacts-title,
+		.store-footer .footer-col.facc salla-apps-icons h3 { display: none !important; }
+
+		/* optional: center brand content on mobile */
+		.store-footer.mobile-center .footer-brand { text-align: center; }
+		.store-footer.mobile-center .footer-brand .navbar-brand { justify-content: center; }
+		.store-footer.mobile-center .footer-brand .store-description { margin-inline: auto; }
+		.store-footer.mobile-center .footer-brand .s-social-list { justify-content: center; }
+		.store-footer.mobile-center .footer-trust-vat { justify-content: center; }
+
+		/* contacts → icon-only row inside the accordion on mobile */
+		.store-footer .footer-col.facc .s-contacts-list.s-contacts-list-vertical {
+			flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 14px;
+		}
+		.store-footer .footer-col.facc .s-contacts-list .s-contacts-item,
+		.store-footer .footer-col.facc .s-contacts-list li,
+		.store-footer .footer-col.facc .s-contacts-list > a { padding: 0; gap: 0; }
+		.store-footer .footer-col.facc .s-contacts-list .s-contacts-item > *:not(.s-contacts-icon),
+		.store-footer .footer-col.facc .s-contacts-list li > a > *:not(.s-contacts-icon),
+		.store-footer .footer-col.facc .s-contacts-list > a > *:not(.s-contacts-icon) { display: none !important; }
+		.store-footer .footer-col.facc .s-contacts-list .s-contacts-item:hover { background: transparent; }
+
+		/* small dotted divider above social (replaces the big solid line) */
+		.store-footer .contact-social {
+			border-top: 1px dotted rgba(255,255,255,.22) !important;
+			margin-top: 18px !important; padding-top: 18px !important;
+		}
+		.store-footer .contact-social .s-social-list { justify-content: center; gap: 12px; }
+	}
+</style>
+
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">
+(function () {
+	var footer = document.querySelector('.store-footer');
+	if (!footer) return;
+	function enhance() {
+		footer.querySelectorAll('.footer-col').forEach(function (col) {
+			if (col.dataset.facc) return;
+			var t = col.querySelector('.footer-col-title, .s-contacts-title, h3');
+			if (!t || !t.textContent.trim()) return; // wait until salla component hydrates
+			col.dataset.facc = '1';
+			col.classList.add('facc');
+			var label = t.textContent.trim();
+			// move all current content into a single collapsible wrapper
+			var body = document.createElement('div');
+			body.className = 'facc-body';
+			while (col.firstChild) { body.appendChild(col.firstChild); }
+			var head = document.createElement('button');
+			head.type = 'button';
+			head.className = 'facc-head';
+			head.innerHTML = '<span>' + label + '</span>' +
+				'<svg class="facc-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+			col.appendChild(head);
+			col.appendChild(body);
+			head.addEventListener('click', function () { col.classList.toggle('open'); });
+		});
+	}
+	enhance();
+	// salla web-components hydrate async: re-run on DOM changes
+	new MutationObserver(enhance).observe(footer, { childList: true, subtree: true });
+	window.addEventListener('load', enhance);
+})();
+</script>
+</div>
+    <salla-modal id="modal" class="model-ph" icon="sicon-alert-engine" position="middle" width="lg" is-closable="true" style="z-index:9999;">
+		<div id="card_popup" class="flex flex-col items-center justify-start md:justify-center gap-3 lg:flex-row  h-full ">
+			<salla-loading size="120" width="16" color="#aed8e0" bg-color="#d2d2d2"></salla-loading>
+		</div>
+	</salla-modal>
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">window.baseUrl='https://salla.sa/am.line.abaya/'; window.is_rtl=true; window.locale='ar';</script><script type="e8ae858af2dca18ad58c0e26-module" id="fast-checkout-js" src="https://cdn.assets.salla.network/prod/@salla.sa/fast-checkout-widget/v0.0.57/widget.esm.js"></script>
+
+
+
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">
+    function injectTwilightBundlesAssets() {
+        window.twilightBundlesObserver.disconnect();
+        if (document.querySelector('#twilight-bundles-assets')) {
+            return;
+        }
+
+        const script = document.createElement('script');
+        script.type = 'module';
+        script.src = "https://cdn.assets.salla.network/prod/@salla.sa/twilight-bundles/latest/twilight-bundles.js";
+        script.defer = true;
+        script.id = 'twilight-bundles-assets';
+        document.head.appendChild(script);
+    }
+    window.twilightBundlesObserver = new MutationObserver((mutations) => {
+        for (const mutation of mutations) {
+            for (const node of mutation.addedNodes) {
+                if (node.nodeType === 1 && node.tagName.toLowerCase() === 'salla-custom-component') {
+                    injectTwilightBundlesAssets();
+                    return;
+                }
+            }
+        }
+    });
+
+    window.twilightBundlesObserver.observe(document.body, { childList: true, subtree: true });
+
+    Salla.onReady(() => document.querySelector('salla-custom-component') && injectTwilightBundlesAssets());
+</script>
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">
+    (function() {
+        // Safe threshold: 14KB (browser limit ~16KB, leave buffer)
+        var COOKIE_SIZE_THRESHOLD = 14000;
+
+        // Essential cookies preserved by NAME only
+        var essentialCookies = {
+            // Session & Security
+            exact: [
+                "__said",
+                "__said",
+                "__ssid",
+                "XSRF-TOKEN"
+            ],
+            // Marketing & Analytics (SEO-critical)
+            marketing: [
+                "_fbp", "_fbc",                                   // Meta/Facebook
+                "_ga", "_gid",                                    // Google Analytics
+                "_ttp",                                           // TikTok
+                "_scid", "_scid_r",                               // Snapchat
+                "twclid", "_twitter_sess", "personalization_id",  // Twitter/X
+                "_hjid", "_hjSessionUser"                         // Hotjar
+            ],
+            // Prefix patterns
+            prefixes: [
+                "_ga_",      // GA4 property-specific
+                "_gcl_",     // Google Ads click IDs
+                "_gac_",     // Google Ads conversion
+                "cf_",       // Cloudflare
+                "_hj",       // Hotjar
+                "intercom-"  // Intercom
+            ]
+        };
+
+        function shouldPreserve(name) {
+            name = name.trim();
+            if (essentialCookies.exact.indexOf(name) !== -1) return true;
+            if (essentialCookies.marketing.indexOf(name) !== -1) return true;
+            for (var i = 0; i < essentialCookies.prefixes.length; i++) {
+                if (name.indexOf(essentialCookies.prefixes[i]) === 0) return true;
+            }
+            return false;
+        }
+
+        function deleteCookie(name) {
+            var hostname = window.location.hostname;
+
+            if (/^(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$/.test(hostname)) {
+                document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/';
+                return;
+            }
+            
+            var domains = [
+                '',                    // Browser default
+                hostname,              // Current domain
+                '.' + hostname         // With dot prefix
+            ];
+
+            var parts = hostname.split('.');
+            for (var i = 1; i < parts.length - 1; i++) {
+                domains.push('.' + parts.slice(i).join('.'));
+            }
+
+            var paths = ['/', ''];
+            var expiry = '=; expires=Thu, 01 Jan 1970 00:00:00 UTC';
+
+            for (var i = 0; i < domains.length; i++) {
+                for (var j = 0; j < paths.length; j++) {
+                    var str = name + expiry;
+                    if (paths[j]) str += '; path=' + paths[j];
+                    if (domains[i]) str += '; domain=' + domains[i];
+                    document.cookie = str;
+                }
+            }
+        }
+
+        // Get cookie size with fallback for older browsers (IE11, Safari < 10.1)
+        function getCookieSize() {
+            var cookie = document.cookie;
+            if (typeof TextEncoder !== 'undefined') {
+                return new TextEncoder().encode(cookie).length;
+            }
+
+            // Fallback: count UTF-8 bytes manually (handles surrogate pairs)
+            var bytes = 0;
+            for (var i = 0; i < cookie.length; i++) {
+                var c = cookie.charCodeAt(i);
+                if (c < 128) {
+                    bytes += 1;
+                } else if (c < 2048) {
+                    bytes += 2;
+                } else if (c >= 0xD800 && c <= 0xDBFF) {
+                    var next = i + 1 < cookie.length ? cookie.charCodeAt(i + 1) : 0;
+                    if (next >= 0xDC00 && next <= 0xDFFF) {
+                        bytes += 4;
+                        i++; 
+                    } else {
+                        bytes += 3;
+                    }
+                } else if (c >= 0xDC00 && c <= 0xDFFF) {
+                    bytes += 3;
+                } else {
+                    bytes += 3;
+                }
+            }
+            return bytes;
+        }
+
+        function parseCookies(cookieStr) {
+            if (!cookieStr) return [];
+            var cookies = [];
+            var pairs = cookieStr.split('; ');
+            for (var i = 0; i < pairs.length; i++) {
+                var idx = pairs[i].indexOf('=');
+                var name;
+                if (idx === -1) {
+                    name = pairs[i].trim();
+                } else {
+                    name = pairs[i].substring(0, idx).trim();
+                }
+                if (name) {
+                    cookies.push({ name: name });
+                }
+            }
+            return cookies;
+        }
+
+        function cleanCookies() {
+            try {
+                if (getCookieSize() < COOKIE_SIZE_THRESHOLD) return;
+
+                var cookies = parseCookies(document.cookie);
+                for (var i = 0; i < cookies.length; i++) {
+                    if (!shouldPreserve(cookies[i].name)) {
+                        deleteCookie(cookies[i].name);
+                    }
+                }
+            } catch (e) {
+                // Silent fail - don't break page for cookie cleanup errors
+            }
+        }
+
+        // Initial cleanup on load && Periodic cleanup for SPAs and long sessions
+        cleanCookies();
+        setInterval(cleanCookies, 10000);
+    })();
+</script>
+    
+    <script type="e8ae858af2dca18ad58c0e26-text/javascript">
+      function dispatchSallaEvents() {
+        salla.event.dispatchEvents({"twilight::init":{"store":{"id":74991224,"ray":50,"logo":"https:\/\/cdn.files.salla.network\/theme\/74991224\/9b9e048b-cbb1-40c7-8916-08c646bc9d20_272x284.png","icon":"https:\/\/cdn.salla.sa\/gREGa\/X4d9LSlQXTLyCLCE2EXW3nsekRa781D4hYwgzlSw.jpg","name":"Am.line.abaya","username":"am.line.abaya","store_country":"SA","country":"SA","url":"https:\/\/salla.sa\/am.line.abaya\/","settings":{"auth":{"email_allowed":true,"mobile_allowed":false,"is_email_required":false,"countries":["sa"],"force_login":false,"social_attempt_enabled":false,"whatsapp_allowed":false,"whatsapp_countries":[],"whatsapp_merchant_allowed":false,"login_tab":false,"user_country":"US","config":null},"cart":{"apply_coupon_enabled":false,"basket_gap":true,"multi_coupon":false,"has_checkout_coupons":false,"has_thankyou_coupons":false},"product":{"total_sold_enabled":0,"manual_quantity":true,"fit_type":null,"related_products_enabled":true,"product-recommendation-type":"brand","filters":null,"show_comments":true,"user_can_comment":true,"show_price_as_dash":true,"notify_options_availability":true,"show_special_offers":true,"show_more":true,"availability_notify":{"email":false,"sms":true,"mobile":false,"whatsapp":false},"bought_together":true,"hide_out_of_stock":false,"sort_options":["ourSuggest","bestSell","topRated","priceFromTopToLow","priceFromLowToTop"]},"category":{"testimonial_enabled":true},"payments":["mada","credit_card","bank","stc_pay","apple_pay","tamara_installment","cod"],"arabic_numbers_enabled":false,"content_copyright":false,"display_copyright":false,"use_sar_symbol":true,"is_multilingual":false,"currencies_enabled":false,"rating_enabled":true,"rating":{"is_enabled":true,"show_on_category":false,"show_on_product":true,"can_rate_store":true,"can_rate_product":true,"can_rate_shipping":true,"show_rating_summary":false,"show_recommendation":true,"allow_likes":false,"allow_attach_images":false,"required_attach_images":false,"allow_attach_videos":true,"required_attach_videos":false,"allow_contact_support":true,"allow_update":false,"update_period":7,"can_customer_hide_name":false,"visitor_can_comment":false,"page_feedback_enabled":true,"allow_reviews_from_product_page":true,"rating_store_points":null,"rating_product_points":null,"rating_shipping_company_points":null,"rating_product_with_image_points":null},"blog":{"is_enabled":true,"allow_likes_and_comments":false},"is_loyalty_enabled":false,"keys":{"maps":"AIzaSyAZpoNuLbXR-VvGYEP4ZbMD9FqZiwjkIkU","gtm":[]},"is_salla_gateway":true,"upload_size":2000,"gtm_order_completed":true,"tax":{"number":null,"certificate":null,"taxable_prices_enabled":false},"certificate":null,"made_in_ksa":false,"commercial_number":null,"freelance_number":"FL-653089335","buy_now":{"label":"Salla","countryCode":"SA","supportedCountries":["SA","BH","KW","OM","QA","AE","JO"],"supportedNetworks":["mada","masterCard","visa"],"validateUri":"\/am.line.abaya\/checkout\/applepay\/validate","myfatoorahS2s":true,"myfatoorahEmbedded":false,"hostedRedirect":false,"currency":"SAR","networks":["mada","masterCard","visa"],"countries":["SA","BH","KW","OM","QA","AE","JO"],"is_digital":false,"guest_checkout":true,"merchant_identifier":"salla-internal.salla.sa","redirect_to_checkout":true},"installments":{"tamara":{"merchantCode":"default","publicKey":"6163e523-986f-47ec-84cc-66a1e58f37bc","installments":"4","has_details":true}},"quick_order":null,"bullet_delivery":null,"order_options":{"mandatory":false}},"meta":{"title":"","description":"","keywords":""},"scope":null,"template":null,"contacts":{"whatsapp":"+966501404695","mobile":"+966501404695"},"social":{"instagram":"https:\/\/www.instagram.com\/Am.line.abaya","tiktok":"https:\/\/www.tiktok.com\/@am.line.abaya?_t=8Z1svAzZZeD&_r=1"},"description":"<p>\u0645\u062a\u062c\u0631 \u0645\u062a\u062e\u0635\u0635 \u0641\u064a \u0628\u064a\u0639 \u0627\u0644\u0639\u0628\u0627\u064a\u0627\u062a \u0644\u0627\u064a\u0648\u062c\u062f \u0627\u0633\u062a\u0628\u062f\u0627\u0644 \u0627\u0648 \u0627\u0633\u062a\u0631\u062c\u0627\u0639 \u0627\u0644\u0627 \u0641\u064a \u062d\u0627\u0644 \u0648\u062c\u0648\u062f \u0639\u064a\u0628 \u0645\u0635\u0646\u0639\u064a \u060c\u060c \u0645\u062f\u0629 \u062a\u0646\u0641\u064a\u0630 \u0627\u0644\u0637\u0644\u0628 \u0667 \u0627\u0644\u0649 \u0661\u0665 \u064a\u0648\u0645<\/p>","apps":[],"features":["loyalty-system-v2","conditional-offer","custom-fields","legacy-login-flow","guest-checkout","embedded-login-checkout","login-before-checkout","cross-store-login","salla-account","tiered-offer","utm-client-ids","bullet-delivery-v2","order-options","feedback-video-attachments","customer-data-export","customer-account-deletion","customer-global-sign-out","allow-reviews-from-product-page","ai-driven-personalized-product","account-handoff","custom-urls","reorder","new_popup_rating","use-translations-cdn"],"is_merchant":false,"support_pickup":false,"order_instruction":{"thank_title":"\u0634\u0643\u0631\u0627 \u0644\u062a\u0633\u0648\u0651\u0642\u0643\u0645 \u0639\u0628\u0631 \u0645\u062a\u062c\u0631\u0646\u0627 \u263a\ufe0f","order_instructions_payment_waiting":"<p>\u0637\u0644\u0628\u0643 \u062d\u0627\u0644\u064a\u0627\u064b \u063a\u064a\u0631 \u0645\u0624\u0643\u062f !<\/p><p>\u0646\u0623\u0645\u0644 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062f\u0641\u0639 \u0639\u0628\u0631 \u0627\u0644\u0631\u0627\u0628\u0637 \u0627\u0644\u0645\u0631\u0633\u0644 \u0644\u062c\u0648\u0627\u0644\u0643<\/p>","order_instructions_under_review":"<p>\u062a\u0645 \u0627\u0633\u062a\u0642\u0628\u0627\u0644 \u0637\u0644\u0628\u0643 \u0628\u0646\u062c\u0627\u062d<\/p><p>\u0633\u062a\u062a\u0645 \u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0637\u0644\u0628 \u0648\u062a\u0623\u0643\u064a\u062f\u0647 \u0641\u064a \u0623\u0642\u0631\u0628 \u0648\u0642\u062a<\/p>","order_instructions_completed":"<p>\u062a\u0645 \u0627\u0633\u062a\u0642\u0628\u0627\u0644 \u0637\u0644\u0628\u0643 \u0628\u0646\u062c\u0627\u062d<\/p><p>\u0633\u064a\u062a\u0645 \u062a\u062c\u0647\u064a\u0632 \u0627\u0644\u0637\u0644\u0628 \u0641\u064a \u0623\u0642\u0631\u0628 \u0648\u0642\u062a<\/p>"},"shipping":{"delivery_location":null,"express_delivery_promise":null,"support_pickup":false,"has_bullet_delivery_tag":false}},"debug":false,"theme":{"name":"618326719","profile":{"id":1471335031,"name":null},"mode":"live","framework":"twig","translations_hash":"178853420345","is_rtl":true,"color":{"primary":"#aed8e0","text":"#000000","is_dark":false,"reverse_primary":"#aed8e0","reverse_text":"#2f5961"},"settings":{"is_breadcrumbs_enabled":true,"placeholder":"images\/placeholder.png"},"assets":"https:\/\/cdn.assets.salla.network\/themes\/1379094127\/1.34.0\/:path","bundle_assets":"https:\/\/cdn.assets.salla.network\/themes\/:bundle\/latest\/:component.js","twilight":{"version":"3.0.85"}},"trace_console":false,"user":{"id":"rtdL6JHevvd6CZAvpuTS0ruenZxlIF3y3kQpU6Tc","type":"guest","email":null,"mobile":null,"language_code":"ar","currency_code":"SAR","country_code":"US","can_comment":false,"avatar":"https:\/\/cdn.assets.salla.network\/prod\/stores\/themes\/default\/assets\/images\/avatar_male.png","is_hidden_name":null,"default_geo_location":{"lat":41.26194,"lng":-95.86083},"first_name":null,"last_name":null,"is_notifiable":false,"fetched_at":"2026-12-05","gender":"","birthday":null},"currencies":{"SAR":{"code":"SAR","name":"\u0631\u064a\u0627\u0644 \u0633\u0639\u0648\u062f\u064a","symbol":"\u0631.\u0633","amount":1,"country_code":"sa"}},"languages":{"AR":{"name":"\u0627\u0644\u0639\u0631\u0628\u064a\u0629","code":"ar","url":"https:\/\/assets.salla.sa\/images\/flags\/ar.svg","is_rtl":true,"country_code":"sa","has_custom_translations":false}},"events":{"Product Viewed":[{"id":768877875,"name":"\u0633\u062c\u0649","categories":[{"id":2163839,"name":"Abayat"},{"id":2163842,"name":"Abayat"},{"id":11218025,"name":"Winter"},{"id":12004616,"name":"New Collection"},{"id":12004618,"name":"Best Seller"}],"category":"Abayat\/Abayat\/Winter\/New Collection\/Best Seller","price":429,"quantity":1,"variant":"","brand":"","image":"https:\/\/cdn.salla.sa\/gREGa\/483a3fe3-dd86-415c-a25a-3c25e45351fb-333.251953125x500-ZKsRaDpMmvEng17ske4YCfEqpAcJQd478keRLzQE.jpg","currency":"SAR","sku":"","value":429,"url":"https:\/\/salla.sa\/am.line.abaya\/\u0633\u062c\u0649\/p768877875","image_url":"https:\/\/cdn.salla.sa\/gREGa\/483a3fe3-dd86-415c-a25a-3c25e45351fb-333.251953125x500-ZKsRaDpMmvEng17ske4YCfEqpAcJQd478keRLzQE.jpg"}]},"page":{"title":"\u0633\u062c\u0649","slug":"product.single","id":768877875,"parent":{"id":"product.index","title":"Best Seller","url":"https:\/\/salla.sa\/am.line.abaya\/best-seller\/c1641775277"}},"headers":{"S-Ray":50,"s-version-id":1471335031},"login":{"url":"https:\/\/accounts.salla.com","turnstile_site_key":"0x4AAAAAAAw2tbDBgPI9NUvr","turnstile":{"key":"0x4AAAAAAAw2tbDBgPI9NUvr","enabled":false,"displayed":false,"mismatched":true,"level":"off"},"social":{"google":true,"facebook":true,"apple":true,"x":false}},"account":{"url":"https:\/\/accounts.salla.com"},"jitsu":{"host":"https:\/\/st.salla.dev","key":"yAKBxDDlIeg8c0qsNtlkjo4up1iTv68J:XSd8tVk8rqijFlxTacQv5QlAGcVuYPzy","debug_key":"bbLD6Xqr1OKsDJfxZBCy7SJN1RIsrkBp:WEa99iY220v9qX7KiuAlML9ldSFJKW2p","events":["Order Completed","Product Added","Product Removed","Product Viewed","Product Added to Wishlist","Product Removed from Wishlist","Cart Viewed","Products Searched","Product List Viewed","Signed Up","Signed In","Signed Out","Product Reviewed","Product Shared","Checkout Started","Payment Info Entered","Coupon Applied","Coupon Denied","Coupon Entered","Coupon Removed","Checkout Step Completed","Promotion Viewed","Promotion Clicked","User Profile Updated","Product List Filtered","Cart Updated","Payment Failed","Checkout Step Viewed","Market Selected","Address Added","Address Updated","Map Clicked","Product Reordered","Recommendation List Viewed","Product Clicked","Payment Submitted","Payment Succeeded","Payment Pending","Guest Registered","Promotion Applied","Promotion Removed","Thank You Cashback Viewed","Account Data Requested","Account Deactivated","Address Deleted","Complete Order Clicked","Apple Pay Clicked","Purchase Now Clicked","Buy As Gift Clicked"],"track_url":null,"context":{"extra":{"version":"1.2041.0","headers":{"s-dispatch-route":"key=s_am.line.abaya; reason=RouteNotFoundError; default=-; rules=0; config=none; age=1","s-server-version":"one"}}}},"affiliate":{"utm_url":"https:\/\/api.salla.dev\/marketing\/v1\/tracking\/visits","cta_enabled":true},"policy_url":"","experiment_running":true},"services::tiktok_pixel.init":{"services":{"tiktok_pixel":{"pixel_id":"DA6B0GBC77U775B0JHOG","version":"salla-v2"}}},"services::snapchat_pixel.init":{"services":{"snapchat_pixel":{"pixel_id":"bfbc79d3-a81b-42b9-b93d-e7b61969a3b0","version":"salla-v2"}}},"services::facebook_pixel.init":{"services":{"facebook_pixel":{"pixel_id":"1547704870240953","version":"salla-v2"}}},"page.view":{"route":"product.showWithSlug","link":"https:\/\/salla.sa\/am.line.abaya\/%D8%B3%D8%AC%D9%89\/p768877875","fingerprint":"6b1f0d49933fbfc74b73d6a4bb4be4ea61b96451"}})
+      }
+
+      if (window.Salla && Salla.status)
+        dispatchSallaEvents();
+      else window.addEventListener('salla::created', dispatchSallaEvents, {once: true});
+    </script>
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">
+    var _user_id = ''; // Set to the user's ID, username, or email address, or '' if not yet known.
+    var _session_id = 'rtdL6JHevvd6CZAvpuTS0ruenZxlIF3y3kQpU6Tc'; // Set to a unique session ID for the visitor's current browsing session.
+
+    var _sift = window._sift = window._sift || [];
+    _sift.push(['_setAccount', '42e2369b33']);
+    _sift.push(['_setUserId', _user_id]);
+    _sift.push(['_setSessionId', _session_id]);
+    _sift.push(['_trackPageview']);
+
+   (function() {
+     function ls() {
+       var e = document.createElement('script');
+       e.src = 'https://cdn.sift.com/s.js';
+       document.body.appendChild(e);
+     }
+     if (window.attachEvent) {
+       window.attachEvent('onload', ls);
+     } else {
+       window.addEventListener('load', ls, false);
+     }
+   })();
+  </script><script type="e8ae858af2dca18ad58c0e26-text/javascript">
+  Salla.onReady(() => {
+const latestProduct = {
+name: 'latest-product', 
+track: function(event, payload) {
+  if (event !== 'Product Viewed') return;
+
+  const pageId = salla.config.get('page').id;
+      console.log('pageId:', pageId, 'is product.single?', salla.url.is_page('product.single'));
+  
+      if (!pageId || !salla.url.is_page('product.single')) return;
+  
+      const storageKey = 's-viewed-products-' + salla.config.get('store')?.id;
+  
+      let existingIds = salla.storage.get(storageKey);
+      console.log('before get:', existingIds, 'type:', typeof existingIds);
+  
+      if (typeof existingIds === 'string') {
+        try { existingIds = JSON.parse(existingIds); } catch { existingIds = []; }
+      }
+      if (!Array.isArray(existingIds)) existingIds = [];
+  
+      const pid = String(pageId);
+      const filteredIds = existingIds.filter(id => String(id) !== pid);
+      filteredIds.unshift(pid);
+  
+      salla.storage.set(storageKey, filteredIds);
+  
+      console.log('after set:', salla.storage.get(storageKey));
+}, 
+page:()=>{}};
+Salla.analytics.registerTracker(latestProduct);
+  });
+</script>
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">
+  Salla.onReady(() => {
+    (() => {
+      
+      const allowed_pages = ["thank-you"]; 
+      const title = {"ar":"شاهدتها مؤخرا","en":"watched it recently"};
+      const limit = "32";
+      const lang = salla.config.get('user')?.language_code || 'ar';
+
+      const injectSection = () => {
+        console.log("allowed_pages:", allowed_pages);
+        console.log("title:", title[lang]);
+        console.log("limit:", limit);
+
+        const slug = salla.config.get("page")?.slug;
+        if (!allowed_pages.includes(slug)) return null;
+
+        let section = document.getElementById("viewed-section");
+        if (section) return section;
+
+        const footer = document.querySelector(".store-footer");
+        if (!footer) return null;
+
+        const html = `
+          <section id="viewed-section" class="s-block container mt-6 sm:mt-8">
+            <div class="s-block__title">
+              <div class="right-side">
+                <h2>${title[lang]}</h2>
+              </div>
+            </div>
+
+            <salla-products-slider autoplay id="viewed-products-list" source="selected" limit="${limit}"></salla-products-slider>
+          </section>
+        `;
+
+        footer.insertAdjacentHTML("beforebegin", html);
+        return document.getElementById("viewed-section");
+      };
+
+      const initViewedProducts = () => {
+        const section = document.getElementById("viewed-section");
+        const list = document.getElementById("viewed-products-list");
+
+        if (!section || !list) return;
+
+        if (!window.salla?.storage || !window.salla?.config) {
+          section.style.display = "none";
+          return;
+        }
+
+        const storeId = salla.config.get("store")?.id;
+        const key = "s-viewed-products-" + storeId;
+
+        const products = salla.storage.get(key) || [];
+        const currentProductId = salla.config.get("page")?.id;
+
+        if (!Array.isArray(products) || products.length === 0) {
+          section.style.display = "none";
+          return;
+        }
+
+        const filteredProducts = currentProductId
+          ? products.filter((product) => {
+              const productId = (product && product.id) ? product.id : product;
+              return String(productId) !== String(currentProductId);
+            })
+          : products;
+
+        if (filteredProducts.length === 0) {
+          section.style.display = "none";
+          return;
+        }
+        
+        const limitedProducts = filteredProducts.slice(0, 32);
+
+        list.setAttribute("source-value", JSON.stringify(limitedProducts));
+        section.style.display = "";
+      };
+
+      const run = () => {
+        const section = injectSection();
+        if (!section) return;
+        initViewedProducts();
+      };
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", run);
+      } else {
+        run();
+      }
+    })();
+  });
+</script>
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">
+(function () {
+    var Salla = window.Salla = window.Salla || {};
+    if (Salla.appScope) { return; }
+
+    
+    var appCtx = {};
+
+    function isAppKey(key) { return typeof key === 'string' && key.indexOf('app.') === 0; }
+
+    
+    var contexts = {"apps":{"ff996b7958c7e2975ebf25424d9fa9b6":[]}};
+    var appsCtx  = contexts.apps || {};
+    var base     = {};   
+    Object.keys(appsCtx).forEach(function (scopeId) {
+        appCtx[scopeId] = appsCtx[scopeId] || {};
+        base[scopeId]   = Object.assign({}, appCtx[scopeId]);
+    });
+
+    
+    Salla.appScope = function (scopeId) {
+        
+        function realSalla()  { return window.salla || window.Salla || {}; }
+        function realConfig() { return realSalla().config || {}; }
+
+        
+        function bucket() {
+            appCtx[scopeId] = appCtx[scopeId] || {};
+            return appCtx[scopeId];
+        }
+
+        
+        function passthrough(obj, prop) {
+            var member = obj[prop];
+            return typeof member === 'function' ? member.bind(obj) : member;
+        }
+
+        
+        function getConfig(key, fallback) {
+            if (isAppKey(key)) {
+                var sub = key.slice(4), b = bucket();
+                return sub in b ? b[sub] : fallback;
+            }
+            var cfg = realConfig();
+            return typeof cfg.get === 'function' ? cfg.get(key, fallback) : fallback;
+        }
+
+        function setConfig(key, value) {
+            if (isAppKey(key)) { bucket()[key.slice(4)] = value; return value; }
+            var cfg = realConfig();
+            return typeof cfg.set === 'function' ? cfg.set(key, value) : value;
+        }
+
+        function hasConfig(key) {
+            if (isAppKey(key)) { return key.slice(4) in bucket(); }
+            return key in realConfig();
+        }
+
+        
+        var configProxy = new Proxy({}, {
+            get: function (target, prop) {
+                if (prop === 'get') { return getConfig; }
+                if (prop === 'set') { return setConfig; }
+                if (prop === 'has') { return hasConfig; }
+                
+                if (isAppKey(prop)) { return getConfig(prop); }
+                return passthrough(realConfig(), prop);
+            },
+            set: function (target, prop, value) { setConfig(prop, value); return true; },
+            has: function (target, prop) { return hasConfig(prop); }
+        });
+
+        
+        return new Proxy({}, {
+            get: function (target, prop) {
+                return prop === 'config' ? configProxy : passthrough(realSalla(), prop);
+            },
+            set: function (target, prop, value) {
+                if (prop === 'config') { return true; }
+                realSalla()[prop] = value;
+                return true;
+            }
+        });
+    };
+
+})();
+</script>
+<script async src="https://cdn.portal.files.salla.network/snippets/prod/691365818/634884746.js" data-snippet-id="13609" data-scope-id="ff996b7958c7e2975ebf25424d9fa9b6" type="e8ae858af2dca18ad58c0e26-text/javascript"></script>
+<script type="e8ae858af2dca18ad58c0e26-text/javascript">
+window.sAdsCAPIEvents = [
+    "rate", "register", "login", "purchase", 
+    "impressions", "checkout", "detail", 
+    "add", "remove", "view"
+];
+
+Salla.onReady(() => {
+    if (window.sAdsCAPIEvents.length > 1 || window.sAdsCAPIEvents[0] !== "purchase") {
+        window.observer = {
+            id: "74991224",
+            events: window.sAdsCAPIEvents
+        };
+
+        const script = document.createElement("script");
+        script.src = "https://cdn.salla.network/js/apps/salla-cap.js";
+        script.defer = true;
+        document.body.appendChild(script);
+    }
+});
+</script>
+<salla-hook name="body:end"></salla-hook><script defer src="https://cdn.assets.salla.network/themes/1379094127/1.34.0/app.js" type="e8ae858af2dca18ad58c0e26-text/javascript"></script>
+<salla-offer-modal></salla-offer-modal>
+<salla-search></salla-search>
+
+    <salla-login-modal></salla-login-modal>
+
+    <script defer src="https://cdn.assets.salla.network/themes/1379094127/1.34.0/product.js" type="e8ae858af2dca18ad58c0e26-text/javascript"></script>
+    <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="e8ae858af2dca18ad58c0e26-|49" defer></script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"0ba4cd7067784c07aa8f5f733dd0f1a2","spa":2}' crossorigin="anonymous"></script>
+<script>window.__CF$cv$params={r:'a65426b63c3fa162',t:'MTc5NjQ4NTI0Ng==',u:'01a246dd6fdd72caa467ccc0485752aa',ut:'CnCXPaV-zDM4NZBg3ROSdJFr03xvwCNwPDmR5t_6A5aY0VdXfxRQRoJMKqIhs5A_9ahIZ7PsbQVBr9cCDZb8ppfUJkhbhN-LAE3nA6YD9kanLsnCLcLeSO-OonL9-f1dOswT_rFK9h9Ys5g_v3SIpHkP_TiH8uZJUFXRk16O6p8DcMCHojpbUihrSjROJPIg',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a65426b63c3fa162',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

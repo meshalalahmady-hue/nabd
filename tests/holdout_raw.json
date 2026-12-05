@@ -1,0 +1,479 @@
+[
+ {
+  "url": "https://salla.sa/alassalah",
+  "truth": {
+   "bnpl": false,
+   "whatsapp": false,
+   "ratings": true,
+   "free_ship": false,
+   "trust": false
+  },
+  "v2": {
+   "bnpl": false,
+   "whatsapp": true,
+   "ratings": true,
+   "free_ship": false,
+   "trust": true
+  },
+  "status": "ok",
+  "sector": "عطور وبخور",
+  "unreadable": false,
+  "score": 71,
+  "findings": [
+   "bnpl_none",
+   "ratings_zero",
+   "delivery_time",
+   "ship_none",
+   "subscription"
+  ],
+  "signals": {
+   "bnpl_enabled": [],
+   "bnpl_visible": [],
+   "payments": [],
+   "config_found": true,
+   "whatsapp": true,
+   "ratings": false,
+   "reviews_text": true,
+   "free_shipping": false,
+   "free_shipping_threshold": null,
+   "trust": [
+    "cr"
+   ],
+   "trust_registered": [
+    "cr"
+   ],
+   "pixels": [
+    "ga"
+   ],
+   "catalog": {
+    "n": 30,
+    "out": 0,
+    "empty_desc": 3,
+    "rated": 0,
+    "on_sale": 21,
+    "more": true
+   },
+   "meta_desc_len": 317
+  }
+ },
+ {
+  "url": "https://salla.sa/a_bh1",
+  "truth": {
+   "bnpl": true,
+   "whatsapp": false,
+   "ratings": true,
+   "free_ship": false,
+   "trust": false
+  },
+  "v2": {
+   "bnpl": true,
+   "whatsapp": true,
+   "ratings": true,
+   "free_ship": false,
+   "trust": true
+  },
+  "status": "ok",
+  "sector": "عطور وبخور",
+  "unreadable": false,
+  "score": 77,
+  "findings": [
+   "bnpl_gap",
+   "empty_desc",
+   "delivery_time",
+   "meta_desc",
+   "ship_none",
+   "subscription"
+  ],
+  "signals": {
+   "bnpl_enabled": [
+    "tamara"
+   ],
+   "bnpl_visible": [],
+   "payments": [
+    "applepay",
+    "bank",
+    "card",
+    "mada",
+    "stcpay",
+    "tamara"
+   ],
+   "config_found": true,
+   "whatsapp": true,
+   "ratings": true,
+   "reviews_text": true,
+   "free_shipping": false,
+   "free_shipping_threshold": null,
+   "trust": [
+    "freelance"
+   ],
+   "trust_registered": [
+    "freelance"
+   ],
+   "pixels": [
+    "ga"
+   ],
+   "catalog": {
+    "n": 30,
+    "out": 3,
+    "empty_desc": 26,
+    "rated": 11,
+    "on_sale": 0,
+    "more": true
+   },
+   "meta_desc_len": 36
+  }
+ },
+ {
+  "url": "https://salla.sa/Alwarf-oud",
+  "truth": {
+   "bnpl": false,
+   "whatsapp": true,
+   "ratings": true,
+   "free_ship": false,
+   "trust": false
+  },
+  "v2": {
+   "bnpl": false,
+   "whatsapp": true,
+   "ratings": true,
+   "free_ship": false,
+   "trust": true
+  },
+  "status": "ok",
+  "sector": "عطور وبخور",
+  "unreadable": false,
+  "score": 71,
+  "findings": [
+   "bnpl_none",
+   "empty_desc",
+   "delivery_time",
+   "ship_none",
+   "subscription"
+  ],
+  "signals": {
+   "bnpl_enabled": [],
+   "bnpl_visible": [],
+   "payments": [
+    "applepay",
+    "bank",
+    "card",
+    "mada",
+    "stcpay"
+   ],
+   "config_found": true,
+   "whatsapp": true,
+   "ratings": true,
+   "reviews_text": true,
+   "free_shipping": false,
+   "free_shipping_threshold": null,
+   "trust": [
+    "freelance"
+   ],
+   "trust_registered": [
+    "freelance"
+   ],
+   "pixels": [
+    "ga"
+   ],
+   "catalog": {
+    "n": 27,
+    "out": 1,
+    "empty_desc": 5,
+    "rated": 3,
+    "on_sale": 1,
+    "more": false
+   },
+   "meta_desc_len": 135
+  }
+ },
+ {
+  "url": "https://salla.sa/priscilla",
+  "truth": {
+   "bnpl": false,
+   "whatsapp": false,
+   "ratings": true,
+   "free_ship": false,
+   "trust": false
+  },
+  "v2": {
+   "bnpl": false,
+   "whatsapp": true,
+   "ratings": true,
+   "free_ship": false,
+   "trust": true
+  },
+  "status": "ok",
+  "sector": "عطور وبخور",
+  "unreadable": false,
+  "score": 71,
+  "findings": [
+   "bnpl_none",
+   "ratings_zero",
+   "ship_none",
+   "subscription"
+  ],
+  "signals": {
+   "bnpl_enabled": [],
+   "bnpl_visible": [],
+   "payments": [],
+   "config_found": true,
+   "whatsapp": true,
+   "ratings": false,
+   "reviews_text": true,
+   "free_shipping": false,
+   "free_shipping_threshold": null,
+   "trust": [
+    "business_center",
+    "certificate",
+    "freelance"
+   ],
+   "trust_registered": [
+    "certificate",
+    "freelance"
+   ],
+   "pixels": [
+    "ga"
+   ],
+   "catalog": {
+    "n": 22,
+    "out": 2,
+    "empty_desc": 0,
+    "rated": 0,
+    "on_sale": 0,
+    "more": false
+   },
+   "meta_desc_len": 125
+  }
+ },
+ {
+  "url": "https://salla.sa/aljawhra-bakhoor",
+  "truth": {
+   "bnpl": false,
+   "whatsapp": true,
+   "ratings": true,
+   "free_ship": true,
+   "trust": false
+  },
+  "v2": {
+   "bnpl": true,
+   "whatsapp": true,
+   "ratings": true,
+   "free_ship": true,
+   "trust": true
+  },
+  "status": "ok",
+  "sector": "عطور وبخور",
+  "unreadable": false,
+  "score": 79,
+  "findings": [
+   "bnpl_gap",
+   "empty_desc",
+   "delivery_time",
+   "ship_threshold",
+   "subscription"
+  ],
+  "signals": {
+   "bnpl_enabled": [
+    "tamara"
+   ],
+   "bnpl_visible": [],
+   "payments": [
+    "applepay",
+    "card",
+    "mada",
+    "stcpay",
+    "tamara"
+   ],
+   "config_found": true,
+   "whatsapp": true,
+   "ratings": true,
+   "reviews_text": true,
+   "free_shipping": true,
+   "free_shipping_threshold": 390,
+   "trust": [
+    "freelance"
+   ],
+   "trust_registered": [
+    "freelance"
+   ],
+   "pixels": [
+    "ga"
+   ],
+   "catalog": {
+    "n": 25,
+    "out": 0,
+    "empty_desc": 14,
+    "rated": 3,
+    "on_sale": 4,
+    "more": false
+   },
+   "meta_desc_len": 139
+  }
+ },
+ {
+  "url": "https://hoe2hn.zid.store/",
+  "truth": {
+   "bnpl": false,
+   "whatsapp": false,
+   "ratings": false,
+   "free_ship": false,
+   "trust": false
+  },
+  "v2": {
+   "bnpl": false,
+   "whatsapp": false,
+   "ratings": false,
+   "free_ship": false,
+   "trust": false
+  },
+  "status": "ok",
+  "sector": "إلكترونيات وإكسسوارات جوال",
+  "unreadable": false,
+  "score": 57,
+  "findings": [
+   "bnpl_none",
+   "whatsapp",
+   "trust_none",
+   "ratings_none",
+   "delivery_time",
+   "ship_none"
+  ],
+  "signals": {
+   "bnpl_enabled": [],
+   "bnpl_visible": [],
+   "payments": [],
+   "config_found": true,
+   "whatsapp": false,
+   "ratings": false,
+   "reviews_text": false,
+   "free_shipping": false,
+   "free_shipping_threshold": null,
+   "trust": [],
+   "trust_registered": [],
+   "pixels": [
+    "ga",
+    "meta",
+    "snap",
+    "tiktok"
+   ],
+   "catalog": null,
+   "meta_desc_len": 204
+  }
+ },
+ {
+  "url": "https://azizstore4.zid.store/",
+  "truth": {
+   "bnpl": false,
+   "whatsapp": false,
+   "ratings": true,
+   "free_ship": false,
+   "trust": false
+  },
+  "v2": {
+   "bnpl": true,
+   "whatsapp": false,
+   "ratings": true,
+   "free_ship": false,
+   "trust": true
+  },
+  "status": "ok",
+  "sector": "أحذية وأزياء",
+  "unreadable": false,
+  "score": 82,
+  "findings": [
+   "whatsapp",
+   "bnpl_logo_only",
+   "delivery_time",
+   "ratings_text_only",
+   "ship_none"
+  ],
+  "signals": {
+   "bnpl_enabled": [],
+   "bnpl_visible": [
+    "emkan"
+   ],
+   "payments": [
+    "applepay",
+    "emkan",
+    "mada"
+   ],
+   "config_found": true,
+   "whatsapp": false,
+   "ratings": false,
+   "reviews_text": true,
+   "free_shipping": false,
+   "free_shipping_threshold": null,
+   "trust": [
+    "cr"
+   ],
+   "trust_registered": [
+    "cr"
+   ],
+   "pixels": [
+    "ga",
+    "meta",
+    "snap",
+    "tiktok"
+   ],
+   "catalog": null,
+   "meta_desc_len": 200
+  }
+ },
+ {
+  "url": "https://pn3t8f.zid.store/",
+  "truth": {
+   "bnpl": false,
+   "whatsapp": false,
+   "ratings": true,
+   "free_ship": false,
+   "trust": false
+  },
+  "v2": {
+   "bnpl": false,
+   "whatsapp": false,
+   "ratings": false,
+   "free_ship": false,
+   "trust": false
+  },
+  "status": "ok",
+  "sector": "عطور وبخور",
+  "unreadable": false,
+  "score": 52,
+  "findings": [
+   "bnpl_none",
+   "whatsapp",
+   "trust_hidden",
+   "ratings_none",
+   "delivery_time",
+   "meta_desc",
+   "ship_none",
+   "no_ga",
+   "subscription"
+  ],
+  "signals": {
+   "bnpl_enabled": [],
+   "bnpl_visible": [],
+   "payments": [
+    "applepay",
+    "mada"
+   ],
+   "config_found": true,
+   "whatsapp": false,
+   "ratings": false,
+   "reviews_text": false,
+   "free_shipping": false,
+   "free_shipping_threshold": null,
+   "trust": [],
+   "trust_registered": [
+    "cr"
+   ],
+   "pixels": [
+    "meta",
+    "snap",
+    "tiktok"
+   ],
+   "catalog": null,
+   "meta_desc_len": 42
+  }
+ }
+]

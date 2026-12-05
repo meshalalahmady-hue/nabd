@@ -1,0 +1,2793 @@
+[
+ {
+  "cat": "قهوة",
+  "plat": "زد",
+  "url": "https://sklxam.zid.store/",
+  "raw": {
+   "ok": true,
+   "secs": 3.4,
+   "final": "https://sklxam.zid.store/",
+   "platform": "zid",
+   "pages": 4,
+   "unreadable": false,
+   "text_len": 4886,
+   "html_len": 216103,
+   "ids": [
+    "ratings_text_only",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "meta_desc",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "ratings_text_only",
+     "title": "كلمة تقييمات موجودة لكن بلا متوسط وعدد ظاهرين",
+     "detail": "المتوسط مع العدد (مثل 4.9 من 400 تقييم) أقوى من وجود قسم فقط.",
+     "evidence": "نص يذكر التقييمات دون بيانات منظمة لمتوسط وعدد.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 4 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "meta_desc",
+     "title": "وصف الموقع في محركات البحث قصير أو مفقود",
+     "detail": "الوصف الجيد (من 80 إلى 160 حرفًا) يحسّن مظهر المتجر في نتائج البحث.",
+     "evidence": "طول الوصف الحالي: 43 حرفًا.",
+     "confidence": "seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "madfu",
+    "mispay",
+    "tabby",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "meta",
+    "snap",
+    "tiktok"
+   ]
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 34.4,
+   "final": "https://sklxam.zid.store/",
+   "platform": "zid",
+   "pages": 4,
+   "unreadable": false,
+   "text_len": 4742,
+   "html_len": 267226,
+   "ids": [
+    "ratings_text_only",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "meta_desc",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "ratings_text_only",
+     "title": "كلمة تقييمات موجودة لكن بلا متوسط وعدد ظاهرين",
+     "detail": "المتوسط مع العدد (مثل 4.9 من 400 تقييم) أقوى من وجود قسم فقط.",
+     "evidence": "نص يذكر التقييمات دون بيانات منظمة لمتوسط وعدد.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 4 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "meta_desc",
+     "title": "وصف الموقع في محركات البحث قصير أو مفقود",
+     "detail": "الوصف الجيد (من 80 إلى 160 حرفًا) يحسّن مظهر المتجر في نتائج البحث.",
+     "evidence": "طول الوصف الحالي: 43 حرفًا.",
+     "confidence": "seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "madfu",
+    "mispay",
+    "tabby",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "meta",
+    "snap",
+    "tiktok"
+   ]
+  }
+ },
+ {
+  "cat": "قهوة",
+  "plat": "زد",
+  "url": "https://skateingstore.zid.store/",
+  "raw": {
+   "ok": true,
+   "secs": 1.9,
+   "final": "https://skateingstore.zid.store/",
+   "platform": "zid",
+   "pages": 4,
+   "unreadable": false,
+   "text_len": 3364,
+   "html_len": 155610,
+   "ids": [
+    "empty_desc",
+    "ratings_text_only",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "meta_desc",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "empty_desc",
+     "title": "منتجات بوصف فارغ",
+     "detail": "1 من 5 منافسين يكتبون تفاصيل المنتج (المنشأ والمعالجة والتحميص).",
+     "evidence": "3 منتجات في البيانات المنظمة بلا وصف.",
+     "confidence": "seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "ratings_text_only",
+     "title": "كلمة تقييمات موجودة لكن بلا متوسط وعدد ظاهرين",
+     "detail": "المتوسط مع العدد (مثل 4.9 من 400 تقييم) أقوى من وجود قسم فقط.",
+     "evidence": "نص يذكر التقييمات دون بيانات منظمة لمتوسط وعدد.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 4 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "meta_desc",
+     "title": "وصف الموقع في محركات البحث قصير أو مفقود",
+     "detail": "الوصف الجيد (من 80 إلى 160 حرفًا) يحسّن مظهر المتجر في نتائج البحث.",
+     "evidence": "طول الوصف الحالي: 42 حرفًا.",
+     "confidence": "seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "madfu",
+    "mispay",
+    "tabby",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "meta",
+    "snap",
+    "tiktok"
+   ]
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 36.0,
+   "final": "https://skateingstore.zid.store/",
+   "platform": "zid",
+   "pages": 4,
+   "unreadable": false,
+   "text_len": 3449,
+   "html_len": 207413,
+   "ids": [
+    "empty_desc",
+    "ratings_text_only",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "meta_desc",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "empty_desc",
+     "title": "منتجات بوصف فارغ",
+     "detail": "1 من 5 منافسين يكتبون تفاصيل المنتج (المنشأ والمعالجة والتحميص).",
+     "evidence": "3 منتجات في البيانات المنظمة بلا وصف.",
+     "confidence": "seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "ratings_text_only",
+     "title": "كلمة تقييمات موجودة لكن بلا متوسط وعدد ظاهرين",
+     "detail": "المتوسط مع العدد (مثل 4.9 من 400 تقييم) أقوى من وجود قسم فقط.",
+     "evidence": "نص يذكر التقييمات دون بيانات منظمة لمتوسط وعدد.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 4 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "meta_desc",
+     "title": "وصف الموقع في محركات البحث قصير أو مفقود",
+     "detail": "الوصف الجيد (من 80 إلى 160 حرفًا) يحسّن مظهر المتجر في نتائج البحث.",
+     "evidence": "طول الوصف الحالي: 42 حرفًا.",
+     "confidence": "seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "madfu",
+    "mispay",
+    "tabby",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "meta",
+    "snap",
+    "tiktok"
+   ]
+  }
+ },
+ {
+  "cat": "قهوة",
+  "plat": "?",
+  "url": "https://mothhelah-store.com/ar",
+  "raw": {
+   "ok": true,
+   "secs": 7.9,
+   "final": "https://mothhelah-store.com/ar",
+   "platform": "salla",
+   "pages": 4,
+   "unreadable": false,
+   "text_len": 397,
+   "html_len": 60093,
+   "ids": [
+    "bnpl_gap",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_gap",
+     "title": "التقسيط الظاهر لا يشمل تابي",
+     "detail": "3 من 5 منافسين يعرضون تابي، و4 من 5 يعرضون تمارا. غياب أحدهما قد يخسر عملاء يفضلونه.",
+     "evidence": "الظاهر: أبل باي، مدى، MISpay، تمارا، visa",
+     "confidence": "seen",
+     "impact": "medium",
+     "needs_connection": "الحصة الفعلية لكل وسيلة دفع من الطلبات"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 4 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "mispay",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "ga"
+   ]
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 54.9,
+   "final": "https://mothhelah-store.com/ar",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 1055,
+   "html_len": 322349,
+   "ids": [
+    "bnpl_gap",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_gap",
+     "title": "التقسيط الظاهر لا يشمل تابي",
+     "detail": "3 من 5 منافسين يعرضون تابي، و4 من 5 يعرضون تمارا. غياب أحدهما قد يخسر عملاء يفضلونه.",
+     "evidence": "الظاهر: أبل باي، مدى، MISpay، تمارا",
+     "confidence": "seen",
+     "impact": "medium",
+     "needs_connection": "الحصة الفعلية لكل وسيلة دفع من الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "mispay",
+    "tamara"
+   ],
+   "whatsapp": true,
+   "pixels": [
+    "ga"
+   ]
+  }
+ },
+ {
+  "cat": "قهوة",
+  "plat": "سلة",
+  "url": "https://salla.sa/sara1.roaster",
+  "raw": {
+   "ok": true,
+   "secs": 1.6,
+   "final": "https://salla.sa/sara1.roaster",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 551,
+   "html_len": 373605,
+   "ids": [
+    "ratings_none",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "emkan",
+    "mada",
+    "madfu",
+    "mispay",
+    "stcpay",
+    "tabby",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": false,
+   "pixels": []
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 20.1,
+   "final": "https://salla.sa/sara1.roaster",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 551,
+   "html_len": 267061,
+   "ids": [
+    "bnpl_none",
+    "ratings_none",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_none",
+     "title": "لا يظهر أي خيار تقسيط",
+     "detail": "4 من 5 متاجر قهوة فحصناها تعرض تقسيطًا بشعارات واضحة. التقسيط الظاهر تحت السعر يخفف تردد الطلبات الكبيرة.",
+     "evidence": "قرأنا 1 صفحات ولم نجد شعارًا أو نصًا لتابي أو تمارا أو غيرهما.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات المدفوعة بالتقسيط ومتوسط قيمتها من بيانات الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [],
+   "whatsapp": false,
+   "pixels": []
+  }
+ },
+ {
+  "cat": "قهوة",
+  "plat": "سلة",
+  "url": "https://salla.sa/sky.roastery",
+  "raw": {
+   "ok": true,
+   "secs": 1.8,
+   "final": "https://salla.sa/sky.roastery",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 361,
+   "html_len": 52573,
+   "ids": [
+    "bnpl_none",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "meta_desc",
+    "newsletter",
+    "pixels_gap",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_none",
+     "title": "لا يظهر أي خيار تقسيط",
+     "detail": "4 من 5 متاجر قهوة فحصناها تعرض تقسيطًا بشعارات واضحة. التقسيط الظاهر تحت السعر يخفف تردد الطلبات الكبيرة.",
+     "evidence": "قرأنا 1 صفحات ولم نجد شعارًا أو نصًا لتابي أو تمارا أو غيرهما.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات المدفوعة بالتقسيط ومتوسط قيمتها من بيانات الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "meta_desc",
+     "title": "وصف الموقع في محركات البحث قصير أو مفقود",
+     "detail": "الوصف الجيد (من 80 إلى 160 حرفًا) يحسّن مظهر المتجر في نتائج البحث.",
+     "evidence": "طول الوصف الحالي: 0 حرفًا.",
+     "confidence": "seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "stcpay"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "ga"
+   ]
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 20.1,
+   "final": "https://salla.sa/sky.roastery",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 721,
+   "html_len": 278489,
+   "ids": [
+    "bnpl_none",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "meta_desc",
+    "newsletter",
+    "pixels_gap",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_none",
+     "title": "لا يظهر أي خيار تقسيط",
+     "detail": "4 من 5 متاجر قهوة فحصناها تعرض تقسيطًا بشعارات واضحة. التقسيط الظاهر تحت السعر يخفف تردد الطلبات الكبيرة.",
+     "evidence": "قرأنا 1 صفحات ولم نجد شعارًا أو نصًا لتابي أو تمارا أو غيرهما.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات المدفوعة بالتقسيط ومتوسط قيمتها من بيانات الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "meta_desc",
+     "title": "وصف الموقع في محركات البحث قصير أو مفقود",
+     "detail": "الوصف الجيد (من 80 إلى 160 حرفًا) يحسّن مظهر المتجر في نتائج البحث.",
+     "evidence": "طول الوصف الحالي: 0 حرفًا.",
+     "confidence": "seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "stcpay"
+   ],
+   "whatsapp": true,
+   "pixels": [
+    "ga"
+   ]
+  }
+ },
+ {
+  "cat": "قهوة",
+  "plat": "سلة",
+  "url": "https://salla.sa/qamra.sa",
+  "raw": {
+   "ok": true,
+   "secs": 1.2,
+   "final": "https://salla.sa/qamra.sa",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": true,
+   "text_len": 122,
+   "html_len": 3921,
+   "ids": [],
+   "findings": [],
+   "payments": [],
+   "whatsapp": false,
+   "pixels": []
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 19.9,
+   "final": "https://salla.sa/qamra.sa",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": true,
+   "text_len": 122,
+   "html_len": 4071,
+   "ids": [],
+   "findings": [],
+   "payments": [],
+   "whatsapp": false,
+   "pixels": []
+  }
+ },
+ {
+  "cat": "قهوة",
+  "plat": "سلة",
+  "url": "https://salla.sa/nwadercoffee",
+  "raw": {
+   "ok": true,
+   "secs": 1.2,
+   "final": "https://salla.sa/nwadercoffee",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": true,
+   "text_len": 71,
+   "html_len": 3889,
+   "ids": [],
+   "findings": [],
+   "payments": [],
+   "whatsapp": false,
+   "pixels": []
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 20.5,
+   "final": "https://salla.sa/nwadercoffee",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": true,
+   "text_len": 71,
+   "html_len": 4039,
+   "ids": [],
+   "findings": [],
+   "payments": [],
+   "whatsapp": false,
+   "pixels": []
+  }
+ },
+ {
+  "cat": "عبايات",
+  "plat": "سلة",
+  "url": "https://salla.sa/MaysAbaya.sa",
+  "raw": {
+   "ok": true,
+   "secs": 1.9,
+   "final": "https://salla.sa/MaysAbaya.sa",
+   "platform": "salla",
+   "pages": 2,
+   "unreadable": false,
+   "text_len": 1020,
+   "html_len": 147422,
+   "ids": [
+    "bnpl_gap",
+    "ratings_text_only",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_gap",
+     "title": "التقسيط الظاهر لا يشمل تابي",
+     "detail": "3 من 5 منافسين يعرضون تابي، و4 من 5 يعرضون تمارا. غياب أحدهما قد يخسر عملاء يفضلونه.",
+     "evidence": "الظاهر: أبل باي، مدى، stcpay، تمارا، visa",
+     "confidence": "seen",
+     "impact": "medium",
+     "needs_connection": "الحصة الفعلية لكل وسيلة دفع من الطلبات"
+    },
+    {
+     "id": "ratings_text_only",
+     "title": "كلمة تقييمات موجودة لكن بلا متوسط وعدد ظاهرين",
+     "detail": "المتوسط مع العدد (مثل 4.9 من 400 تقييم) أقوى من وجود قسم فقط.",
+     "evidence": "نص يذكر التقييمات دون بيانات منظمة لمتوسط وعدد.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 2 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "stcpay",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": true,
+   "pixels": [
+    "ga"
+   ]
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 14.6,
+   "final": "https://salla.sa/MaysAbaya.sa",
+   "platform": "salla",
+   "pages": 2,
+   "unreadable": false,
+   "text_len": 1382,
+   "html_len": 343302,
+   "ids": [
+    "ratings_text_only",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "ratings_text_only",
+     "title": "كلمة تقييمات موجودة لكن بلا متوسط وعدد ظاهرين",
+     "detail": "المتوسط مع العدد (مثل 4.9 من 400 تقييم) أقوى من وجود قسم فقط.",
+     "evidence": "نص يذكر التقييمات دون بيانات منظمة لمتوسط وعدد.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 2 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "emkan",
+    "mada",
+    "madfu",
+    "mispay",
+    "stcpay",
+    "tabby",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": true,
+   "pixels": [
+    "ga"
+   ]
+  }
+ },
+ {
+  "cat": "عبايات",
+  "plat": "سلة",
+  "url": "https://salla.sa/al-ahoud-l",
+  "raw": {
+   "ok": true,
+   "secs": 1.4,
+   "final": "https://salla.sa/al-ahoud-l",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 687,
+   "html_len": 48589,
+   "ids": [
+    "bnpl_none",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_none",
+     "title": "لا يظهر أي خيار تقسيط",
+     "detail": "4 من 5 متاجر قهوة فحصناها تعرض تقسيطًا بشعارات واضحة. التقسيط الظاهر تحت السعر يخفف تردد الطلبات الكبيرة.",
+     "evidence": "قرأنا 1 صفحات ولم نجد شعارًا أو نصًا لتابي أو تمارا أو غيرهما.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات المدفوعة بالتقسيط ومتوسط قيمتها من بيانات الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "ga"
+   ]
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 20.0,
+   "final": "https://salla.sa/al-ahoud-l",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 975,
+   "html_len": 194371,
+   "ids": [
+    "bnpl_none",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_none",
+     "title": "لا يظهر أي خيار تقسيط",
+     "detail": "4 من 5 متاجر قهوة فحصناها تعرض تقسيطًا بشعارات واضحة. التقسيط الظاهر تحت السعر يخفف تردد الطلبات الكبيرة.",
+     "evidence": "قرأنا 1 صفحات ولم نجد شعارًا أو نصًا لتابي أو تمارا أو غيرهما.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات المدفوعة بالتقسيط ومتوسط قيمتها من بيانات الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "ga"
+   ]
+  }
+ },
+ {
+  "cat": "عبايات",
+  "plat": "سلة",
+  "url": "https://salla.sa/am.line.abaya",
+  "raw": {
+   "ok": true,
+   "secs": 1.6,
+   "final": "https://salla.sa/am.line.abaya",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 1156,
+   "html_len": 135945,
+   "ids": [
+    "bnpl_gap",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "pixels_gap",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_gap",
+     "title": "التقسيط الظاهر لا يشمل تابي",
+     "detail": "3 من 5 منافسين يعرضون تابي، و4 من 5 يعرضون تمارا. غياب أحدهما قد يخسر عملاء يفضلونه.",
+     "evidence": "الظاهر: أبل باي، مدى، stcpay، تمارا",
+     "confidence": "seen",
+     "impact": "medium",
+     "needs_connection": "الحصة الفعلية لكل وسيلة دفع من الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "stcpay",
+    "tamara"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "ga"
+   ]
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 20.3,
+   "final": "https://salla.sa/am.line.abaya",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 1528,
+   "html_len": 339481,
+   "ids": [
+    "bnpl_gap",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "pixels_gap",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_gap",
+     "title": "التقسيط الظاهر لا يشمل تابي",
+     "detail": "3 من 5 منافسين يعرضون تابي، و4 من 5 يعرضون تمارا. غياب أحدهما قد يخسر عملاء يفضلونه.",
+     "evidence": "الظاهر: أبل باي، مدى، stcpay، تمارا",
+     "confidence": "seen",
+     "impact": "medium",
+     "needs_connection": "الحصة الفعلية لكل وسيلة دفع من الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "stcpay",
+    "tamara"
+   ],
+   "whatsapp": true,
+   "pixels": [
+    "ga"
+   ]
+  }
+ },
+ {
+  "cat": "عبايات",
+  "plat": "سلة",
+  "url": "https://salla.sa/shdn.abaya",
+  "raw": {
+   "ok": true,
+   "secs": 2.4,
+   "final": "https://salla.sa/shdn.abaya",
+   "platform": "salla",
+   "pages": 2,
+   "unreadable": false,
+   "text_len": 450,
+   "html_len": 375112,
+   "ids": [
+    "ratings_none",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 2 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 2 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "emkan",
+    "mada",
+    "madfu",
+    "mispay",
+    "stcpay",
+    "tabby",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": false,
+   "pixels": []
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 14.0,
+   "final": "https://salla.sa/shdn.abaya",
+   "platform": "salla",
+   "pages": 2,
+   "unreadable": false,
+   "text_len": 450,
+   "html_len": 269893,
+   "ids": [
+    "bnpl_none",
+    "ratings_none",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_none",
+     "title": "لا يظهر أي خيار تقسيط",
+     "detail": "4 من 5 متاجر قهوة فحصناها تعرض تقسيطًا بشعارات واضحة. التقسيط الظاهر تحت السعر يخفف تردد الطلبات الكبيرة.",
+     "evidence": "قرأنا 2 صفحات ولم نجد شعارًا أو نصًا لتابي أو تمارا أو غيرهما.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات المدفوعة بالتقسيط ومتوسط قيمتها من بيانات الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 2 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 2 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay"
+   ],
+   "whatsapp": false,
+   "pixels": []
+  }
+ },
+ {
+  "cat": "عبايات",
+  "plat": "سلة",
+  "url": "https://salla.sa/gozlan",
+  "raw": {
+   "ok": true,
+   "secs": 1.2,
+   "final": "https://salla.sa/gozlan",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 402,
+   "html_len": 363544,
+   "ids": [
+    "ratings_none",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "meta_desc",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "meta_desc",
+     "title": "وصف الموقع في محركات البحث قصير أو مفقود",
+     "detail": "الوصف الجيد (من 80 إلى 160 حرفًا) يحسّن مظهر المتجر في نتائج البحث.",
+     "evidence": "طول الوصف الحالي: 46 حرفًا.",
+     "confidence": "seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "emkan",
+    "mada",
+    "madfu",
+    "mispay",
+    "stcpay",
+    "tabby",
+    "tamara",
+    "visa"
+   ],
+   "whatsapp": false,
+   "pixels": []
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 19.9,
+   "final": "https://salla.sa/gozlan",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 402,
+   "html_len": 258242,
+   "ids": [
+    "bnpl_none",
+    "ratings_none",
+    "ship_none",
+    "no_ga",
+    "delivery_time",
+    "subscription",
+    "meta_desc",
+    "newsletter",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_none",
+     "title": "لا يظهر أي خيار تقسيط",
+     "detail": "4 من 5 متاجر قهوة فحصناها تعرض تقسيطًا بشعارات واضحة. التقسيط الظاهر تحت السعر يخفف تردد الطلبات الكبيرة.",
+     "evidence": "قرأنا 1 صفحات ولم نجد شعارًا أو نصًا لتابي أو تمارا أو غيرهما.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات المدفوعة بالتقسيط ومتوسط قيمتها من بيانات الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "no_ga",
+     "title": "لا يظهر تتبع جوجل أناليتكس أو GTM",
+     "detail": "بدون تتبع لا يمكن قياس مصدر الزيارات وأثر التجارب.",
+     "evidence": "لم نجد سكربت جوجل في الصفحات المقروءة. قد يكون مفعّلًا من إعدادات المنصة.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "meta_desc",
+     "title": "وصف الموقع في محركات البحث قصير أو مفقود",
+     "detail": "الوصف الجيد (من 80 إلى 160 حرفًا) يحسّن مظهر المتجر في نتائج البحث.",
+     "evidence": "طول الوصف الحالي: 46 حرفًا.",
+     "confidence": "seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [],
+   "whatsapp": false,
+   "pixels": []
+  }
+ },
+ {
+  "cat": "عبايات",
+  "plat": "سلة",
+  "url": "https://salla.sa/woven-2030",
+  "raw": {
+   "ok": true,
+   "secs": 1.4,
+   "final": "https://salla.sa/woven-2030",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 337,
+   "html_len": 41921,
+   "ids": [
+    "bnpl_none",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_none",
+     "title": "لا يظهر أي خيار تقسيط",
+     "detail": "4 من 5 متاجر قهوة فحصناها تعرض تقسيطًا بشعارات واضحة. التقسيط الظاهر تحت السعر يخفف تردد الطلبات الكبيرة.",
+     "evidence": "قرأنا 1 صفحات ولم نجد شعارًا أو نصًا لتابي أو تمارا أو غيرهما.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات المدفوعة بالتقسيط ومتوسط قيمتها من بيانات الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "ga"
+   ]
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 20.1,
+   "final": "https://salla.sa/woven-2030",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 728,
+   "html_len": 205869,
+   "ids": [
+    "bnpl_none",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_none",
+     "title": "لا يظهر أي خيار تقسيط",
+     "detail": "4 من 5 متاجر قهوة فحصناها تعرض تقسيطًا بشعارات واضحة. التقسيط الظاهر تحت السعر يخفف تردد الطلبات الكبيرة.",
+     "evidence": "قرأنا 1 صفحات ولم نجد شعارًا أو نصًا لتابي أو تمارا أو غيرهما.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات المدفوعة بالتقسيط ومتوسط قيمتها من بيانات الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay"
+   ],
+   "whatsapp": true,
+   "pixels": [
+    "ga"
+   ]
+  }
+ },
+ {
+  "cat": "عبايات",
+  "plat": "سلة",
+  "url": "https://salla.sa/tarhaa__",
+  "raw": {
+   "ok": true,
+   "secs": 1.0,
+   "final": "https://salla.sa/tarhaa__",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 403,
+   "html_len": 46259,
+   "ids": [
+    "bnpl_gap",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "whatsapp",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_gap",
+     "title": "التقسيط الظاهر لا يشمل تابي",
+     "detail": "3 من 5 منافسين يعرضون تابي، و4 من 5 يعرضون تمارا. غياب أحدهما قد يخسر عملاء يفضلونه.",
+     "evidence": "الظاهر: أبل باي، مدى، stcpay، تمارا",
+     "confidence": "seen",
+     "impact": "medium",
+     "needs_connection": "الحصة الفعلية لكل وسيلة دفع من الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "whatsapp",
+     "title": "لا رابط واتساب ظاهر",
+     "detail": "واتساب أهم قناة تواصل مع العميل السعودي، ويحتاجه نبض أيضًا لأخذ موافقة التجارب.",
+     "evidence": "لا رابط واتساب في HTML الصفحة الرئيسية، وقد يُضاف بجافاسكربت.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "stcpay",
+    "tamara"
+   ],
+   "whatsapp": false,
+   "pixels": [
+    "ga"
+   ]
+  },
+  "rendered": {
+   "ok": true,
+   "secs": 19.8,
+   "final": "https://salla.sa/tarhaa__",
+   "platform": "salla",
+   "pages": 1,
+   "unreadable": false,
+   "text_len": 731,
+   "html_len": 196875,
+   "ids": [
+    "bnpl_gap",
+    "ratings_none",
+    "ship_none",
+    "delivery_time",
+    "subscription",
+    "newsletter",
+    "pixels_gap",
+    "sold_counter"
+   ],
+   "findings": [
+    {
+     "id": "bnpl_gap",
+     "title": "التقسيط الظاهر لا يشمل تابي",
+     "detail": "3 من 5 منافسين يعرضون تابي، و4 من 5 يعرضون تمارا. غياب أحدهما قد يخسر عملاء يفضلونه.",
+     "evidence": "الظاهر: أبل باي، مدى، stcpay، تمارا",
+     "confidence": "seen",
+     "impact": "medium",
+     "needs_connection": "الحصة الفعلية لكل وسيلة دفع من الطلبات"
+    },
+    {
+     "id": "ratings_none",
+     "title": "لا يظهر تقييم ولا عدد تقييمات",
+     "detail": "3 من 5 منافسين يعرضون تقييمات بأعداد. عرضها قرب السعر يساعد الزائر الجديد على الثقة.",
+     "evidence": "لا بيانات تقييم منظمة ولا نص تقييمات في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "هل التقييمات مفعّلة داخل المتجر وكم عددها الفعلي"
+    },
+    {
+     "id": "ship_none",
+     "title": "لا يظهر عرض شحن مجاني",
+     "detail": "3 من 5 منافسين يعلنون حدًا للشحن المجاني. قد يكون الشحن المجاني مفعّلًا لكنه غير معلن.",
+     "evidence": "لم نجد نص شحن مجاني في 1 صفحات.",
+     "confidence": "not_seen",
+     "impact": "medium",
+     "needs_connection": "نسبة الطلبات بشحن مجاني فعليًا وتأثيره على متوسط السلة"
+    },
+    {
+     "id": "delivery_time",
+     "title": "لا يظهر وعد توصيل بمدة محددة",
+     "detail": "لم نجد عند أي منافس مدة توصيل مكتوبة، فكتابتها (حسب المدينة) فرصة تميّز.",
+     "evidence": "لا نص «خلال X أيام/ساعات» في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": null
+    },
+    {
+     "id": "subscription",
+     "title": "لا يظهر اشتراك للتجديد الدوري",
+     "detail": "زد توفر ميزة اشتراكات، ولم نجد أي متجر من المتاجر الفاحصة يعرضها. للمنتجات الاستهلاكية يمكن أن تكون فرصة، لكنها تحتاج اختبارًا.",
+     "evidence": "لا نص اشتراك في الصفحات المقروءة.",
+     "confidence": "idea",
+     "impact": "medium",
+     "needs_connection": "فاصل إعادة الشراء الفعلي: هل يتكرر الطلب بانتظام"
+    },
+    {
+     "id": "newsletter",
+     "title": "لا يظهر تسجيل للنشرة أو قائمة الخصم الأول",
+     "detail": "التقاط البريد أو الجوال من الزائر الأول يعطي قناة مجانية للتواصل.",
+     "evidence": "لا نص نشرة بريدية في الصفحات المقروءة.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "pixels_gap",
+     "title": "بعض بكسلات الإعلان غير ظاهرة: ميتا، سناب، تيك توك",
+     "detail": "تفيد في الإعلانات وإعادة الاستهداف لو كنت تعلن في هذه المنصات.",
+     "evidence": "الظاهر في الصفحة: ga. قد تُحمَّل بكسلات أخرى بجافاسكربت ولا يراها الفحص.",
+     "confidence": "not_seen",
+     "impact": "low",
+     "needs_connection": null
+    },
+    {
+     "id": "sold_counter",
+     "title": "لا عداد مبيعات على المنتجات",
+     "detail": "بعض المنافسين يعرضون عدد المباع، ويعمل كإثبات اجتماعي مع المنتجات الجديدة.",
+     "evidence": "لا نص «تم بيع X» في الصفحات.",
+     "confidence": "idea",
+     "impact": "low",
+     "needs_connection": null
+    }
+   ],
+   "payments": [
+    "applepay",
+    "mada",
+    "stcpay",
+    "tamara"
+   ],
+   "whatsapp": true,
+   "pixels": [
+    "ga"
+   ]
+  }
+ }
+]
